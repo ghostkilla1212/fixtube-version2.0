@@ -2,3 +2,9 @@ body {
   background-color: #000;
 }
 
+.logo {
+  width: 200px;
+  position: absolute;
+  top: -20px;
+}
+

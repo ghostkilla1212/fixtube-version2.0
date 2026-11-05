@@ -5,8 +5,14 @@ export default function App() {
   const [count, setCount] = useState(0);
 
   return (
-    <main>
-     <img src="./src/assets/logo/fixtube logo.png" alt="FixTube Logo" />
-    </main>
+function Header() {
+return (
+    <header>
+      <img src="./src/assets/logo/fixtube logo.png" className="logo" alt="FixTube Logo" />
+    </header>
+)
+}
+
+
   );
 }
