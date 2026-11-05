@@ -7,8 +7,11 @@ export default function App() {
 function Header() {
   return (
     <header>
-      <img src="./src/assets/logo/fixtube logo.png" />
+        <img src={logo} className="logo" className alt="FixTube Logo" />
     </header>
 );
 }
 }
+
+
+
