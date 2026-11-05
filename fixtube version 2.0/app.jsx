@@ -4,15 +4,11 @@ import './src/index.css';
 export default function App() {
   const [count, setCount] = useState(0);
 
-  return (
 function Header() {
-return (
+  return (
     <header>
-      <img src="./src/assets/logo/fixtube logo.png" className="logo" alt="FixTube Logo" />
+      <img src="./src/assets/logo/fixtube logo.png" />
     </header>
-)
+);
 }
-
-
-  );
 }
