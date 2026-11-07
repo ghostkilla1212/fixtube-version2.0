@@ -10,14 +10,15 @@ import logo from './assets/logo/fixtube logo.png';
 
 
 
-
 export default function App() {
   return (
-    <header>
-      <img src={logo} className="logo" alt="FixTube Logo" />
+    <main>
+  <img src={logo} className="logo" alt="FixTube Logo" />
 
-<SearchBar />
-<SideBar />
-    </header>
+  <button onClick={() => setIsOpen(!isOpen)}>Toggle Menu</button>
+
+      <SearchBar />
+      <SideBar />
+    </main>
   );
 }
