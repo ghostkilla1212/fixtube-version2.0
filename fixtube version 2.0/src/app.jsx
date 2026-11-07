@@ -15,7 +15,7 @@ export default function App() {
     <main>
   <img src={logo} className="logo" alt="FixTube Logo" />
 
-  <button onClick={() => setIsOpen(!isOpen)}>Toggle Menu</button>
+ 
 
       <SearchBar />
       <SideBar />
