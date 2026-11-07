@@ -1,12 +1,12 @@
+import { useState } from 'react';
+import './sideBar.css';
 
 function Sidebar() {
-   const [isSidebarOpen, setIsSidebarOpen] = useState(false)
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
-return (
-  <div className='btn-container'>
-
-  </div>
-)
+  return (
+   <button>fff</button>
+  );
 }
 
 export default Sidebar;

@@ -14,7 +14,7 @@ export default function App() {
     <main>
   <img src={logo} className="logo" alt="FixTube Logo" />
 
- 
+
 
       <SearchBar />
       <SideBar />
