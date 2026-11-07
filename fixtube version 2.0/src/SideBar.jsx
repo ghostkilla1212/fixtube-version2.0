@@ -1,7 +1,6 @@
-import { useState } from 'react';
 
 function Sidebar() {
- const [isSidebarOpen, setIsSidebarOpen] = useState(false)
+   const [isSidebarOpen, setIsSidebarOpen] = useState(false)
 
 return (
   <div className='btn-container'>
