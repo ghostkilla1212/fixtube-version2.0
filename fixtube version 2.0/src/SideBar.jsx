@@ -1,10 +1,12 @@
 import { useState } from 'react';
 
 function Sidebar() {
- const [isSidebarOpen, setIsSidebarOpen] = useState(true)
+ const [isSidebarOpen, setIsSidebarOpen] = useState(false)
 
 return (
-  
+  <div className='btn-container'>
+
+  </div>
 )
 }
 
