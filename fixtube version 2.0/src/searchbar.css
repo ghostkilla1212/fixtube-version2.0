@@ -1,0 +1,19 @@
+.searchbar-container {
+text-align: center;
+padding: 13px;
+}
+
+.searchbar-input {
+    background-color: gray;
+    color: red;
+    padding: 17px;
+    width: 400px;
+    border: none;
+    border-radius: 12px;
+}
+
+
+.searchbar-button {
+   background-color: rgba(128, 128, 128, 0.726);
+   color: white;
+}

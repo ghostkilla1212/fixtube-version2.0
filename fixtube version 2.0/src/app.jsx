@@ -1,6 +1,7 @@
-import './src/index.css'
-import SearchBar from '/SearchBar.jsx';
-import logo from './src/assets/logo/fixtube logo.png';
+import './index.css';
+import './searchbar.css';
+import SearchBar from './SearchBar.jsx';
+import logo from './assets/logo/fixtube logo.png';
 
 export default function App() {
   return (
@@ -11,4 +12,3 @@ export default function App() {
     </header>
   );
 }
-
