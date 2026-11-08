@@ -18,9 +18,10 @@ const [isOpen, setIsOpen] = useState(false)
     <main>
     <img src={logo} className="logo" alt="FixTube Logo" />
     
+
       <SearchBar />
       <SideBar isOpen={isOpen} />
-      <button onClick={() => setIsOpen(true)}>Open Sidebar</button>
+       <button onClick={() => setIsOpen(true)}>Open Sidebar</button>
     </main>
   );
 }
