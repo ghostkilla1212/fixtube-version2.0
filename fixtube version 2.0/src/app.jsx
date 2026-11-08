@@ -21,7 +21,7 @@ const [isOpen, setIsOpen] = useState(false)
 
       <SearchBar />
       <SideBar isOpen={isOpen} />
-       <button onClick={() => setIsOpen(true)}>Open Sidebar</button>
+       <button className='Sidebar-container-btn' onClick={() => setIsOpen(true)}>Open Sidebar</button>
     </main>
   );
 }

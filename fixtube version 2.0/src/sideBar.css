@@ -1,14 +1,24 @@
 .Sidebar-container {
-position: sticky;
+position: fixed;
 background-color: red;
 width: 10%;
 height: 70%;
+top: 200px;
 }
 
+.Sidebar-container-btn {
+    color: white;
+    background-color: rgb(49, 49, 49);
+    border: none;
+    position: absolute;
+    top: 175px;
+    padding: 3px;
+    border-radius: 12px;
+    cursor: pointer;
+}
 
 .Sidebar-container li a  {
 display: flex;
 flex-direction: column;
-gap: 13px;
 color: white;
 }
