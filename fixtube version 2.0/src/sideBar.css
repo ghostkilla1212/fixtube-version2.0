@@ -5,3 +5,10 @@ width: 10%;
 height: 70%;
 }
 
+
+.Sidebar-container li {
+display: flex;
+flex-direction: column;
+gap: 13px;
+color: white;
+}
