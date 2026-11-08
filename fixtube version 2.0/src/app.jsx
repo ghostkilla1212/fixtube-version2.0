@@ -12,16 +12,16 @@ import logo from './assets/logo/fixtube logo.png';
 
 
 export default function App() {
-const [isOpen, setIsOpen] = useState(false)
+const [isOpen, setIsOpen] = useState(false);
 
   return (
     <main>
     <img src={logo} className="logo" alt="FixTube Logo" />
     
-
+    
       <SearchBar />
       <SideBar isOpen={isOpen} />
-       <button className='Sidebar-container-btn' onClick={() => setIsOpen(true)}>Open Sidebar</button>
+       <button className='Sidebar-container-btn' onClick={() => setIsOpen(!isOpen)}>Open Sidebar</button>
     </main>
   );
 }

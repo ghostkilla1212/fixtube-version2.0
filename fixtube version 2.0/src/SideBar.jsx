@@ -2,7 +2,9 @@ import React from 'react';
 import './sideBar.css';
 
 function Sidebar(props) {
-  const { isOpen, onClose, children } = props
+  const { isOpen} = props
+
+  if (!isOpen) return null;
   return (
    <div className='Sidebar-container'>
     <ul>
