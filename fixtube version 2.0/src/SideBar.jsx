@@ -1,7 +1,8 @@
 import React from 'react';
 import './sideBar.css';
 
-function Sidebar() {
+function Sidebar(props) {
+  const { isOpen, onClose, children } = props
   return (
    <div className='Sidebar-container'>
     <ul>
