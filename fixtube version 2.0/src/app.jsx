@@ -1,3 +1,4 @@
+import { useState } from 'react'; // 1. useState hier dazuholen
 import './index.css';
 import './Searchbar.css';
 import './sideBar.css';
@@ -10,14 +11,15 @@ import logo from './assets/logo/fixtube logo.png';
 
 
 export default function App() {
+const [isOpen, setIsOpen] = useState(false)
+
   return (
     <main>
-  <img src={logo} className="logo" alt="FixTube Logo" />
-
-
-
+    <img src={logo} className="logo" alt="FixTube Logo" />
+    
       <SearchBar />
-      <SideBar />
+      <SideBar isOpen={isOpen} />
+      <button onClick={() => setIsOpen(true)}>Open Sidebar</button>
     </main>
   );
 }
