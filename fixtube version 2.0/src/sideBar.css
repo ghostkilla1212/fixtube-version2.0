@@ -1,12 +1,12 @@
 .Sidebar-container {
-position: fixed;
+position: sticky;
 background-color: red;
 width: 10%;
 height: 70%;
 }
 
 
-.Sidebar-container li {
+.Sidebar-container li a  {
 display: flex;
 flex-direction: column;
 gap: 13px;
