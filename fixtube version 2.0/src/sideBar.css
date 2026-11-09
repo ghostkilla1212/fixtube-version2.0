@@ -1,11 +1,12 @@
 .Sidebar-container {
-position: relative;
+position: absolute;
 background: #242424;
 background: linear-gradient(276deg, rgba(36, 36, 36, 1) 0%, rgba(0, 0, 0, 1) 100%);
 width: 18%;
-height: 70%;
-top: -3%;
+height: 20%;
+top: 10%;
 border-radius: 12px;
+margin-left: 80%;
 }
 
 .Sidebar-container-btn {
