@@ -1,5 +1,4 @@
 import React from 'react';
-import './sideBar.css';
 
 function Sidebar(props) {
   const { isOpen} = props
@@ -19,6 +18,8 @@ function Sidebar(props) {
           Hey, we're Fixtube, and we're a community project.
 If you'd like to help develop this project, message us on Telegram at Fixtube.
         </p>
+
+
       </li>
     </ul>
    </div>
