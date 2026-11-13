@@ -10,12 +10,18 @@
      display: block;
      margin-bottom: 12px;
      padding: 2%;
+     color: white ;
+}
+
+.login-container ::placeholder  {
+    color: white;
 }
 
 .login-container button {
    background: #544949;
-background: linear-gradient(276deg, rgba(84, 73, 73, 1) 38%, rgba(0, 0, 0, 1) 100%);
-border: none;
-border-radius: 12px;
-color: white;
+   background: linear-gradient(276deg, rgba(84, 73, 73, 1) 38%, rgba(0, 0, 0, 1) 100%);
+  border: none;
+ border-radius: 12px;
+ color: white;
+ cursor: pointer;
 }
