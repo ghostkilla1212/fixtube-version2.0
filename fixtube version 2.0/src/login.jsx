@@ -3,8 +3,7 @@ import { useState, } from "react";
 export default function login() {
 const [username, setUsername] = useState('');
 const [password, setPassword] = useState('');
-const [loginyes, serLoginyes] = useState('');
-
+const [loginStatus, setLoginStatus] = useState('');
 
 
 
