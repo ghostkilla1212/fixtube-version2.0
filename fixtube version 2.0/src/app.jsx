@@ -5,7 +5,6 @@ import './sideBar.css';
 import './login.css';
 import SearchBar from './SearchBar.jsx';
 import SideBar from './sidebar.jsx';
-import Login from './login.jsx';
 
 
 import logo from './assets/logo/fixtube logo.png';
@@ -25,7 +24,6 @@ const [isOpen, setIsOpen] = useState(false);
     
 
       <SearchBar />
-      <Login />
       <SideBar isOpen={isOpen} />
        <button  className='Sidebar-container-btn' onClick={() => setIsOpen(!isOpen)}>
         <img className='sidebar-container-btn' src='/src/assets/logo/icon ordner/menus.png'></img>
