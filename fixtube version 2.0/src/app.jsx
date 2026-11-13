@@ -13,8 +13,6 @@ import logo from './assets/logo/fixtube logo.png';
 
 
 
-
-
 export default function App() {
 const [isOpen, setIsOpen] = useState(false);
 
