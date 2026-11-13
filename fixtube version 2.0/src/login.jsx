@@ -1,7 +1,11 @@
-import { use, useState } from "react";
+import { useState, } from "react";
 
 export default function login() {
-  useState
+ const [username, setUsername] = useState('');
+ const [password, setPassword] = useState('');
+ const [message, setMessage] = useState('');
+
+ 
     
   return (
     <div className="login-container">
