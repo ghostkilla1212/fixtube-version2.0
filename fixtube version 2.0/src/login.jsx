@@ -28,6 +28,8 @@ const [loginStatus, setLoginStatus] = useState('');
          </button>
 
           {loginStatus && <p>{loginStatus}</p>}
+
     </div>
+
   );
 };

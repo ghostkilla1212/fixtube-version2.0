@@ -1,4 +1,6 @@
 import React from 'react';
+import Login from './login.jsx';
+
 
 function Sidebar(props) {
   const { isOpen} = props
@@ -10,8 +12,10 @@ function Sidebar(props) {
       <li>
         <a href=''>Home</a>
         <a href=''>help center</a>
-        <a href=''>log in</a>
         <a href=''>fixtube premium</a>
+
+
+         <Login />
 
         <h1 className='sidebar-heading-subtitle'>about us</h1>
         <p className='sidebar-heading-subtitle'>
@@ -23,6 +27,5 @@ If you'd like to help develop this project, message us on Telegram at Fixtube.
    </div>
   );
 }
-
 export default Sidebar;
 
