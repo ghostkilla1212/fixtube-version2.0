@@ -1,9 +1,9 @@
 import { useState, } from "react";
 
 export default function login() {
- function loginButton() {
-  alert('Logged in successfully')
- }
+const [username, setUsername] = useState('');
+const [password, setPassword] = useState('');
+const [loginyes, serLoginyes] = useState('');
 
 
 
