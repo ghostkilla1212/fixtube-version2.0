@@ -26,3 +26,6 @@
  cursor: pointer;
 }
 
+.login-container p {
+    color: white;
+}
