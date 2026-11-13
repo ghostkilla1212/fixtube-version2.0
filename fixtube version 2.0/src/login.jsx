@@ -6,6 +6,14 @@ const [password, setPassword] = useState('');
 const [loginStatus, setLoginStatus] = useState('');
 
 
+function loginButton() {
+  if (!username || ! password) {
+    setLoginStatus("please log in ")
+    return;
+  }
+}
+
+ 
 
   return (
     <div className="login-container">
@@ -17,4 +25,4 @@ const [loginStatus, setLoginStatus] = useState('');
          </button>
     </div>
   );
-}
+};
