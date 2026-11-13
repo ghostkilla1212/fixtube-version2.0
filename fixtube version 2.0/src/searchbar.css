@@ -4,7 +4,8 @@ padding: 10px;
 }
 
 .searchbar-input {
-    background-color: rgb(36, 36, 36);
+    background: #4d4d4d;
+background: linear-gradient(276deg, rgba(77, 77, 77, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
     color: white;
     padding: 17px;
     width: 400px;
