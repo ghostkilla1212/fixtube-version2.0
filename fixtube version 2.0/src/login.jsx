@@ -17,8 +17,8 @@ function loginButton() {
 
   return (
     <div className="login-container">
-        <input type="text" placeholder="username" name="uname" required></input>
-         <input type="password" placeholder="Enter Password" name="psw" required></input>
+        <input type="text" placeholder="username" name="uname" value={username} onChange={(e) => setUsername(e.target.value)} required></input>
+         <input type="password" placeholder="Enter Password" name="psw" value={password} onChange={(e) => setPassword(e.target.value)} required></input>
 
          <button onClick={loginButton}>
           Login
