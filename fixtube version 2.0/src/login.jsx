@@ -2,7 +2,7 @@ import { useState, } from "react";
 
 export default function login() {
  function loginButton() {
-  alert('logtin')
+  alert('Logged in successfully')
  }
 
 
@@ -14,7 +14,7 @@ export default function login() {
          <input type="password" placeholder="Enter Password" name="psw" required></input>
 
          <button onClick={loginButton}>
-          eeeeeeee
+          Login
          </button>
     </div>
   );
