@@ -23,6 +23,8 @@ function loginButton() {
          <button onClick={loginButton}>
           Login
          </button>
+
+          {loginStatus && <p>{loginStatus}</p>}
     </div>
   );
 };
