@@ -1,0 +1,21 @@
+.login-container {
+    margin-left: 60%;
+}
+
+.login-container input {
+    background: #242424;
+     background: linear-gradient(276deg, rgba(36, 36, 36, 1) 0%, rgba(0, 0, 0, 1) 100%);
+     border: none;
+     border-radius: 12px;
+     display: block;
+     margin-bottom: 12px;
+     padding: 2%;
+}
+
+.login-container button {
+   background: #544949;
+background: linear-gradient(276deg, rgba(84, 73, 73, 1) 38%, rgba(0, 0, 0, 1) 100%);
+border: none;
+border-radius: 12px;
+color: white;
+}
