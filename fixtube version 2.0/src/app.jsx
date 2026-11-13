@@ -24,7 +24,7 @@ const [isOpen, setIsOpen] = useState(false);
       <SearchBar />
       <SideBar isOpen={isOpen} />
        <button  className='Sidebar-container-btn' onClick={() => setIsOpen(!isOpen)}>
-        <img className='sidebar-container-btn' src='/src/assets/logo/icon ordner/menus.png'></img>
+        <img className='sidebar-container-btn' src='/src/assets/logo/icon ordner/menu icon.png'></img>
        </button>
     </main>
   );
