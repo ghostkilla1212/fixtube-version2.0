@@ -9,10 +9,9 @@ const [loginStatus, setLoginStatus] = useState('');
 function loginButton() {
   if (!username || ! password) {
     setLoginStatus("please log in ")
-    return;
+      return;
+    }
   }
-}
-
 
 
   return (
