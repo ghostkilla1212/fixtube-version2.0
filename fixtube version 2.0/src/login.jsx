@@ -5,7 +5,7 @@ export default function login() {
 const [username, setUsername] = useState('');
 const [password, setPassword] = useState('');
 const [loginStatus, setLoginStatus] = useState('');
-const [previewUrl, setPreviewUrl] = useState(null);
+const [previewUrl, setPreviewUrl] = useState('');
 
 
 
