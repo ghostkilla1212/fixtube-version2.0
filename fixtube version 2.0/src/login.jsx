@@ -11,12 +11,14 @@ const [photoUploadStatus, setPhotoUploadStatus] = useState ("idle");
 
 function  handlePhotoSelect (event) {
   const file = event.target.files[0];
-}
 
-if (file) {
+  if (file) {
   setSelectedPhoto(file);
   setPhotoUploadStatus("idle");
 }
+}
+
+
 
 
 
