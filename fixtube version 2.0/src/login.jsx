@@ -25,9 +25,6 @@ function  handlePhotoSelect (event) {
 
 
 
-
-
-
   function loginButton() {
     if (!username.trim() || !password.trim()) {
       setLoginStatus("Please enter both username and password.");
@@ -42,6 +39,8 @@ function  handlePhotoSelect (event) {
         <input type="text" placeholder="username" name="uname" value={username} onChange={(e) => setUsername(e.target.value)} required></input>
          <input type="password" placeholder="Enter Password" name="psw" value={password} onChange={(e) => setPassword(e.target.value)} required></input>
          <input type="file" accept="image/*" onChange={handlePhotoSelect}></input>
+
+      
 
 
          <button onClick={loginButton}>
