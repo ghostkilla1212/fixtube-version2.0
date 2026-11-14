@@ -29,6 +29,7 @@ const [previewUrl, setPreviewUrl] = useState('');
          <input type="password" placeholder="Enter Password" name="psw" value={password} onChange={(e) => setPassword(e.target.value)} required></input>
 
 <div className="profile-container">
+  <p className="profile-container">Upload a profile picture ⬇️</p>
         <input
          type="file"
          accept="image/*"
