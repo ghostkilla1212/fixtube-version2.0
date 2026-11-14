@@ -8,7 +8,15 @@ const [loginStatus, setLoginStatus] = useState('');
 
 const [selectedPhoto, setSelectedPhoto] = useState (null);
 const [photoUploadStatus, setPhotoUploadStatus] = useState ("idle");
-const previewRef = useRef(null);
+
+function  handlePhotoSelect (event) {
+  const file = event.target.files[0];
+}
+
+if (file) {
+  setSelectedPhoto(file);
+  setPhotoUploadStatus("idle");
+}
 
 
 
