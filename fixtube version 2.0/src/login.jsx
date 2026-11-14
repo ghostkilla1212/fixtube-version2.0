@@ -1,11 +1,13 @@
 
 import { useRef, useState, } from "react";
+import './login.css';
 
 export default function login() {
 const [username, setUsername] = useState('');
 const [password, setPassword] = useState('');
 const [loginStatus, setLoginStatus] = useState('');
 const [previewUrl, setPreviewUrl] = useState(null);
+
 
 
 
@@ -28,6 +30,7 @@ const [previewUrl, setPreviewUrl] = useState(null);
          <input type="password" placeholder="Enter Password" name="psw" value={password} onChange={(e) => setPassword(e.target.value)} required></input>
 
          <input
+         className="profile-input"
          type="file"
          accept="image/*"
          onChange={(e) => {
