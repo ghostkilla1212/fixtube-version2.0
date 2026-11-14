@@ -7,7 +7,7 @@ import SearchBar from './SearchBar.jsx';
 import SideBar from './sidebar.jsx';
 
 
-import logo from './assets/logo/fixtube logo.png';
+import logo from '/src/assets/logo/fixtube logo version 2.0.jpeg';
 
 
 
