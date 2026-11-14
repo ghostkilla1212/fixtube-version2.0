@@ -48,7 +48,6 @@ const [previewUrl, setPreviewUrl] = useState(null);
     alt="Profile Preview"
   />
 )}
- 
          <button onClick={loginButton}>
           Login
          </button>
