@@ -1,9 +1,15 @@
-import { useState, } from "react";
+import { useRef, useState, } from "react";
 
 export default function login() {
 const [username, setUsername] = useState('');
 const [password, setPassword] = useState('');
 const [loginStatus, setLoginStatus] = useState('');
+
+
+const [selectedPhoto, setSelectedPhoto] = useState (null);
+const [photoUploadStatus, setPhotoUploadStatus] = useState ("idle");
+const previewRef = useRef(null);
+
 
 
 
