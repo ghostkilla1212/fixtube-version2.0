@@ -12,6 +12,7 @@ const [photoUploadStatus, setPhotoUploadStatus] = useState ("idle");
 const [previewUrl, setPreviewUrl] = useState(null);
 
 
+
 function  handlePhotoSelect (event) {
   const file = event.target.files[0];
 
@@ -38,10 +39,18 @@ function  handlePhotoSelect (event) {
     <div className="login-container">
         <input type="text" placeholder="username" name="uname" value={username} onChange={(e) => setUsername(e.target.value)} required></input>
          <input type="password" placeholder="Enter Password" name="psw" value={password} onChange={(e) => setPassword(e.target.value)} required></input>
-         <input type="file" accept="image/*" onChange={handlePhotoSelect}></input>
 
-      
+         <input
+         type="file"
+         accept="image/*"
+         onChange={(e) => {
+          const file = e.target.files[0];
 
+          if (file) {
+            setPreviewUrl(URL.createObjectURL(file));
+          }
+         }}
+         />
 
          <button onClick={loginButton}>
           Login
