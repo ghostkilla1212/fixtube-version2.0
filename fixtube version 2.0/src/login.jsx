@@ -7,20 +7,10 @@ const [password, setPassword] = useState('');
 const [loginStatus, setLoginStatus] = useState('');
 
 
-const [selectedPhoto, setSelectedPhoto] = useState (null);
-const [photoUploadStatus, setPhotoUploadStatus] = useState ("idle");
+
 const [previewUrl, setPreviewUrl] = useState(null);
 
 
-
-function  handlePhotoSelect (event) {
-  const file = event.target.files[0];
-
-  if (file) {
-  setSelectedPhoto(file);
-  setPhotoUploadStatus("idle");
-}
-}
 
 
 
@@ -51,6 +41,13 @@ function  handlePhotoSelect (event) {
           }
          }}
          />
+
+         {previewUrl && (
+  <img
+    src={previewUrl}
+    alt="Profile Preview"
+  />
+)}
 
          <button onClick={loginButton}>
           Login
