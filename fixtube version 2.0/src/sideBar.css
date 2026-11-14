@@ -3,7 +3,7 @@ position: absolute;
 background: #242424;
 background: linear-gradient(276deg, rgba(36, 36, 36, 1) 0%, rgba(0, 0, 0, 1) 100%);
 width: 18%;
-height: 40%;
+height: 50%;
 top: 10%;
 border-radius: 12px;
 margin-left: 80%;
@@ -25,5 +25,5 @@ margin-left: 80%;
 .Sidebar-container li a  {
 display: flex;
 flex-direction: column;
-color: white;
+color: white; 
 }

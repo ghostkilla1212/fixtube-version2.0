@@ -1,0 +1,136 @@
+
+/* MOBILE ANPASSUNG */
+
+@media (max-width: 768px) {
+
+    body {
+        background-color: #000;
+    }
+
+    .logo {
+        width: 130px;
+        top: 80px;
+    }
+
+    .login-container .login-container {
+        margin-left: 0;
+    }
+
+    .login-container input {
+        width: 90%;
+        padding: 12px;
+        margin-bottom: 12px;
+        box-sizing: border-box;
+    }
+
+    .login-container button {
+        padding: 12px;
+        width: 90%;
+    }
+
+    .login-container p {
+        font-size: 85%;
+    }
+
+    .profile-container img {
+        width: 65px;
+    }
+
+    .searchbar-container {
+        padding: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .searchbar-input {
+        width: 100%;
+        padding: 14px;
+        box-sizing: border-box;
+    }
+
+    .searchbar-button {
+        right: 0;
+    }
+
+    .Sidebar-container {
+        width: 75%;
+        height: 70%;
+        top: 12%;
+        margin-left: 12%;
+    }
+
+    .Sidebar-container-btn img {
+        width: 20px;
+        top: 10px;
+        right: 10px;
+    }
+
+    .Sidebar-container li a {
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+
+/*tablet css*/
+
+
+/* TABLET ANPASSUNG */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .logo {
+        width: 160px;
+        top: 5px;
+    }
+
+    .login-container .login-container {
+        margin-left: 50%;
+    }
+
+    .login-container input {
+        padding: 2%;
+        margin-bottom: 12px;
+    }
+
+    .login-container button {
+        padding: 10px;
+    }
+
+    .profile-container img {
+        width: 75px;
+    }
+
+    .searchbar-container {
+        padding: 10px;
+    }
+
+    .searchbar-input {
+        width: 350px;
+        padding: 15px;
+    }
+
+    .searchbar-button {
+        right: 3%;
+    }
+
+    .Sidebar-container {
+        width: 25%;
+        height: 55%;
+        top: 10%;
+        margin-left: 73%;
+    }
+
+    .Sidebar-container-btn img {
+        width: 5%;
+        top: 10px;
+        right: 10px;
+    }
+
+    .Sidebar-container li a {
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+
