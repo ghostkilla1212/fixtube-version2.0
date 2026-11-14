@@ -1,6 +1,5 @@
 
 import { useRef, useState, } from "react";
-import './login.css';
 
 export default function login() {
 const [username, setUsername] = useState('');
@@ -29,25 +28,27 @@ const [previewUrl, setPreviewUrl] = useState(null);
         <input type="text" placeholder="username" name="uname" value={username} onChange={(e) => setUsername(e.target.value)} required></input>
          <input type="password" placeholder="Enter Password" name="psw" value={password} onChange={(e) => setPassword(e.target.value)} required></input>
 
-         <input
-         className="profile-input"
+<div className="profile-container">
+        <input
          type="file"
          accept="image/*"
          onChange={(e) => {
           const file = e.target.files[0];
 
-          if (file) {
+            if (file) {
             setPreviewUrl(URL.createObjectURL(file));
           }
          }}
          />
 
-         {previewUrl && (
+  {previewUrl && (
   <img
     src={previewUrl}
     alt="Profile Preview"
   />
 )}
+</div>
+ 
       
          <button onClick={loginButton}>
           Login

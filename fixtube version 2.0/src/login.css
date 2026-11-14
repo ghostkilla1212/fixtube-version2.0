@@ -30,3 +30,17 @@
     color: white;
     font-size: 90%;
 }
+
+
+/*⬆️⬆️ alles was mit logo zu tun hat*/
+/*⬇️⬇️ alles was mit profil zu tun hat*/
+
+
+.profile-container input {
+    background: none;
+    color: gray;
+}
+
+.profile-container img {
+    width: 90px;
+}
