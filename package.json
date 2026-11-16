@@ -1,7 +1,8 @@
 {
   "dependencies": {
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-draggable": "^4.7.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
