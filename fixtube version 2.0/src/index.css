@@ -7,4 +7,9 @@ body {
   position: absolute;
   top: -1px;
   cursor: pointer;
+  border-radius: 154px;
+}
+
+.color-btn {
+  color: red;
 }

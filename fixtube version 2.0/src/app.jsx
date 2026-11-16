@@ -1,4 +1,4 @@
-import { useState } from 'react'; // 1. useState hier dazuholen
+import { useState, useEffect} from 'react';  // 1. useState hier dazuholen
 import './index.css';
 import './Searchbar.css';
 import './sideBar.css';
@@ -19,6 +19,15 @@ export default function App() {
 const [isOpen, setIsOpen] = useState(false);
 const nodeRef = useRef(null) /*nodeRef ist der name, useRef ist ein react hook, null bedeutet dass die searchbar sich nicht bewegt*/
 
+
+const [color, setColor] = useState("black")
+const click = color => {
+  setColor(color)
+}
+
+useEffect(() => {
+  document.body.style.backgroundColor = color
+})
   return (
     <main>
       <Draggable nodeRef={nodeRef}>
@@ -26,7 +35,7 @@ const nodeRef = useRef(null) /*nodeRef ist der name, useRef ist ein react hook, 
       </Draggable>
 
 
-    
+   <button className='btn-color' onClick={() => click("gray")}>change</button>
 
       <SearchBar />
       <SideBar isOpen={isOpen} />
