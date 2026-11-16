@@ -10,6 +10,14 @@ body {
   border-radius: 154px;
 }
 
-.color-btn {
-  color: red;
+.btn-color {
+ background: #4d4d4d;
+background: linear-gradient(276deg, rgba(77, 77, 77, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
+color: white;
+border: none;
+border-radius: 12px;
+padding: 13px;
+margin-left: 94%;
+position: absolute;
+top:  10%;
 }
