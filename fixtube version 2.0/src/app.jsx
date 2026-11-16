@@ -6,7 +6,7 @@ import './login.css';
 import './mobile.css'
 import SearchBar from './SearchBar.jsx';
 import SideBar from './sidebar.jsx';
-import logo from '/src/assets/logo/fixtube logo version 2.0.jpeg';
+import logo from '/src/assets/logo/logo.png';
 
 import React, { useRef } from 'react';
 import Draggable from 'react-draggable'; /*hier instaliere ich die react bibliothek und impotiere ich das*/
