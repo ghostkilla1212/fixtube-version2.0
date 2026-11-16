@@ -35,7 +35,7 @@ useEffect(() => {
       </Draggable>
 
 
-   <button className='btn-color' onClick={() => click("gray")}>change</button>
+   <button className='btn-color' onClick={() => click("gray")}>Change the background</button>
 
       <SearchBar />
       <SideBar isOpen={isOpen} />

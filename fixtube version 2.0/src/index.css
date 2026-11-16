@@ -11,13 +11,13 @@ body {
 }
 
 .btn-color {
- background: #4d4d4d;
-background: linear-gradient(276deg, rgba(77, 77, 77, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
+ background: none;
 color: white;
 border: none;
 border-radius: 12px;
 padding: 13px;
-margin-left: 94%;
+margin-left: 90%;
 position: absolute;
 top:  10%;
+cursor: pointer;
 }
