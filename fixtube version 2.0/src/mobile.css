@@ -70,6 +70,10 @@
         flex-direction: column;
     }
 
+   .btn-color {
+    display: none;
+   } 
+
 }
 
 /*tablet css*/
@@ -130,6 +134,10 @@
     .Sidebar-container li a {
         display: flex;
         flex-direction: column;
+    }
+
+    .btn-color {
+        display: none;
     }
 
 }
