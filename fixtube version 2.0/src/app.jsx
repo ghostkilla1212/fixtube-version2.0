@@ -8,16 +8,22 @@ import SearchBar from './SearchBar.jsx';
 import SideBar from './sidebar.jsx';
 import logo from '/src/assets/logo/fixtube logo version 2.0.jpeg';
 
+import React, { useRef } from 'react';
+import Draggable from 'react-draggable'; /*hier instaliere ich die react bibliothek und impotiere ich das*/
+
 
 
 
 
 export default function App() {
 const [isOpen, setIsOpen] = useState(false);
+const nodeRef = useRef(null) /*nodeRef ist der name, useRef ist ein react hook, null bedeutet dass die searchbar sich nicht bewegt*/
 
   return (
     <main>
-    <img src={logo} className="logo" alt="FixTube Logo" />
+      <Draggable nodeRef={nodeRef}>
+      <img ref={nodeRef} src={logo} className="logo" alt="FixTube Logo" />
+      </Draggable>
 
 
     

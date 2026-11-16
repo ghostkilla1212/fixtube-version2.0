@@ -13,7 +13,6 @@ const [previewUrl, setPreviewUrl] = useState('');
 
 
 
-
   function loginButton() {
     if (!username.trim() || !password.trim()) {
       setLoginStatus("Please enter both username and password.");
