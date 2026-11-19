@@ -4,12 +4,14 @@ import './Searchbar.css';
 import './sideBar.css';
 import './login.css';
 import './mobile.css'
+import './top button.css'
 import SearchBar from './SearchBar.jsx';
 import SideBar from './sidebar.jsx';
 import logo from '/src/assets/logo/logo.png';
 
 import React, { useRef } from 'react';
 import Draggable from 'react-draggable'; /*hier instaliere ich die react bibliothek und impotiere ich das*/
+import Topbutton from './top button.jsx';
 
 
 
@@ -36,7 +38,7 @@ useEffect(() => {
 
     
    <button className='btn-color' onClick={() => click("gray")}>Change the background</button>
-
+<Topbutton />
       <SearchBar />
       <SideBar isOpen={isOpen} />
        <button  className='Sidebar-container-btn' onClick={() => setIsOpen(!isOpen)}>
