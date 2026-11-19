@@ -34,7 +34,7 @@ useEffect(() => {
       <img ref={nodeRef} src={logo} className="logo" alt="FixTube Logo" />
       </Draggable>
 
-
+    
    <button className='btn-color' onClick={() => click("gray")}>Change the background</button>
 
       <SearchBar />
