@@ -1,6 +1,8 @@
-
+import React, { useState } from 'react';
 export default function LanguageMenu() {
       return (
-        <button>dd</button>
+        <button className='lang-btn' onClick={() => setIsOpen(true)}>
+          <img src=''
+        </button>
   );
 }
