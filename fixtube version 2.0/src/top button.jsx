@@ -1,9 +1,14 @@
 
-export default function SearchBar() {
+export default function Topbutton() {
+    const scrollTop = () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth",
+        });
+    };
     return (
-        <button className="top-btn">
+        <button onClick={scrollTop} className="top-btn">
             <img src="/src/assets/logo/icon ordner/top.png"></img>
-            ss
         </button>      
   );
 }

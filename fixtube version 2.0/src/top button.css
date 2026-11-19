@@ -2,11 +2,12 @@
     background: none;
     border: none;
     cursor: pointer;
-    position: absolute;
-    top: 40%;
-    left: 42%;
+    position: fixed;
+    bottom: 20px;
+    left: 94%;
+    cursor: pointer;
 }
 
 .top-btn img {
-    width: 10%;
+    width: 80%;
 }
