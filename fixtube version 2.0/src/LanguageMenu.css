@@ -2,5 +2,16 @@
     background: none;
     border: none;
     color: white;
+    font-size: 110%;
+    margin-left: 33%;
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
 }
+
+.lang-btn img {
+    width: 23px;
+}
+
+
 
