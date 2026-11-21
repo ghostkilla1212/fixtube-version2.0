@@ -13,12 +13,12 @@ export default function LanguageMenu() {
 
 
         {isOpen && (
-          <div className='language-popup'
-          
-          />
-        )}
+          <div className='language-popup'>
+            
+          </div>
+        )};
 
 
-        </div>       
+        </div>
   ); 
 }
