@@ -1,5 +1,6 @@
 import React from 'react';
 import Login from './login.jsx';
+import LanguageMenu from './LanguageMenu.jsx'
 
 
 function Sidebar(props) {
@@ -16,6 +17,7 @@ function Sidebar(props) {
 
 
          <Login />
+         <LanguageMenu />
       </li>
     </ul>
    </div>

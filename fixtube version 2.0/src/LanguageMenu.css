@@ -3,7 +3,8 @@
     border: none;
     color: white;
     font-size: 110%;
-    margin-left: 33%;
+    position: absolute;
+    bottom: 10%;
     display: flex;
     gap: 10px;
     cursor: pointer;
