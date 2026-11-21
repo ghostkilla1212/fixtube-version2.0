@@ -3,9 +3,9 @@ import './LanguageMenu.css'
 
 
 export default function LanguageMenu() {
-  const [IsOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
       return (
-        <button className='lang-btn' onClick={() => setIsOpen(true)}>
+        <button className='lang-btn' onClick={() => setIsOpen(false)}>
           <img src='/src/assets/logo/icon ordner/ubersetzen.png' alt='icon' />
           <span>language</span>
         </button>
