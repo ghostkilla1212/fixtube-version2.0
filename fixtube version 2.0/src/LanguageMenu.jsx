@@ -9,7 +9,7 @@ export default function LanguageMenu() {
           <img src='/src/assets/logo/icon ordner/ubersetzen.png' alt='icon' />
           <span>language</span>
         </button>
+
        
-    
   ); 
 }
