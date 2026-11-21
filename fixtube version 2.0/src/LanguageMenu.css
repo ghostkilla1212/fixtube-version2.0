@@ -1,5 +1,6 @@
 .lang-btn  {
-    background: none;
+background: linear-gradient(276deg, rgba(77, 77, 77, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
+border-radius: 12px;
     border: none;
     color: white;
     font-size: 110%;
