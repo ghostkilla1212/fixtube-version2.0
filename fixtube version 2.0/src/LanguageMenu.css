@@ -21,15 +21,18 @@ border-radius: 12px;
 
 
 
-
 .language-popup {
-    background-color: red;
+   background: #4a4646;
+   background: linear-gradient(276deg, rgba(74, 70, 70, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
+    border-radius: 12px;
     position: fixed;
-    top: 50%;
-    left: 50%;
+    top: 30%;
+    right: 43%;
     width: 20%;
     height: 50%
 }
+
+
 
 
 
