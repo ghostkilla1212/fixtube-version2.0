@@ -1,6 +1,6 @@
 import React from 'react';
 import Login from './login.jsx';
-import LanguageMenu from './support.jsx'
+import SupportMenu from './support.jsx'
 
 
 function Sidebar(props) {
@@ -12,12 +12,11 @@ function Sidebar(props) {
     <ul>
       <li>
         <a href=''>Home</a>
-        <a href=''>help center</a>
         <a href=''>fixtube premium</a>
 
 
          <Login />
-         <LanguageMenu />
+         <SupportMenu />
       </li>
     </ul>
    </div>
