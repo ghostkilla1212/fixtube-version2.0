@@ -4,6 +4,8 @@ import './supportMenu.css';
 
 export default function supportMenu() {
   const [isOpen, setIsOpen] = useState(false);
+
+
       return (
         <div className='support-btn'>
  <button className='support-btn' onClick={() => setIsOpen(!isOpen)}>
@@ -14,7 +16,7 @@ export default function supportMenu() {
 
         {isOpen && (
           <div className='support-popup'>
-       
+            <input type='text' placeholder='support' className='support-chatbox'></input>
           </div>
         )}
 
