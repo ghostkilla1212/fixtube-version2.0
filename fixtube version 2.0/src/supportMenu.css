@@ -32,9 +32,14 @@ border-radius: 12px;
     height: 50%
 }
 
-.support-header {
-   background-color: rgba(128, 128, 128, 0.075);
-   height: 15%;
+.support-logo {
+    background: none;
+    border: none;
+    color: white;
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    bottom: 89%;
 }
 
 

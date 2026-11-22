@@ -16,9 +16,10 @@ export default function supportMenu() {
 
         {isOpen && (
           <div className='support-popup'>
-            <header className='support-header'>
-             
-             </header> 
+           <button className='support-logo'>
+           <img src='/src/assets/logo/icon ordner/customer-support.png' alt='icon'></img>
+           <span>Fixtube support</span>
+           </button>
           </div>
         )}
 
