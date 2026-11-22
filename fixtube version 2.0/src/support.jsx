@@ -16,7 +16,9 @@ export default function supportMenu() {
 
         {isOpen && (
           <div className='support-popup'>
-            <input type='text' placeholder='support' className='support-chatbox'></input>
+            <header className='support-header'>
+             
+             </header> 
           </div>
         )}
 
