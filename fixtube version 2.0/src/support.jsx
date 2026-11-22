@@ -4,6 +4,9 @@ import './supportMenu.css';
 
 export default function supportMenu() {
   const [isOpen, setIsOpen] = useState(false);
+  const CHAT_RULES = {
+    keywords: ['hi', 'hello', 'hey'],
+  }
 
 
       return (
@@ -20,6 +23,8 @@ export default function supportMenu() {
            <img src='/src/assets/logo/icon ordner/customer-support.png' alt='icon'></img>
            <span>Fixtube Support</span>
            </button>
+
+
           </div>
         )}
 
