@@ -37,9 +37,15 @@ border-radius: 12px;
     border: none;
     color: white;
     display: flex;
-    gap: 10px;
+    gap: 13px;
     position: absolute;
     bottom: 89%;
+}
+
+.support-logo img {
+    background-color: gray;
+    border-radius: 12px;
+    padding: 3px;
 }
 
 
