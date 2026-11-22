@@ -6,6 +6,9 @@ export default function supportMenu() {
   const [isOpen, setIsOpen] = useState(false);
   const CHAT_RULES = {
     keywords: ['hi', 'hello', 'hey'],
+    Responses: [
+      "Hey, how can I help you today?",
+    ]
   }
 
 
