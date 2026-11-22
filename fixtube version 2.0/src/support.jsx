@@ -1,0 +1,24 @@
+import React, { useState } from 'react';
+import './supportMenu.css';
+
+
+export default function supportMenu() {
+  const [isOpen, setIsOpen] = useState(false);
+      return (
+        <div className='support-btn'>
+ <button className='support-btn' onClick={() => setIsOpen(!isOpen)}>
+          <img src='/src/assets/logo/icon ordner/customer-support.png' alt='icon'></img>
+          <span>Support</span>
+        </button>
+
+
+        {isOpen && (
+          <div className='support-popup'>
+       
+          </div>
+        )}
+
+
+        </div>
+  ); 
+}

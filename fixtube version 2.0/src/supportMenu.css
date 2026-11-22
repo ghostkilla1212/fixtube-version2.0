@@ -1,4 +1,4 @@
-.lang-btn  {
+.support-btn  {
 background: linear-gradient(276deg, rgba(77, 77, 77, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
 border-radius: 12px;
     border: none;
@@ -11,7 +11,7 @@ border-radius: 12px;
     cursor: pointer;
 }
 
-.lang-btn img {
+.support-btn img {
     width: 23px;
 }
 
@@ -20,7 +20,7 @@ border-radius: 12px;
 /*popup css⬇️⬇️ */
 
 
-.language-popup {
+.support-popup {
         background: 
         radial-gradient(ellipse at top, #303030 0%, transparent 65%),
         linear-gradient(145deg, #080808 0%, #171717 50%, #101010 100%);
