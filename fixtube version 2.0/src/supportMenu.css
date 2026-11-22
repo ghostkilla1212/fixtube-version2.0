@@ -37,13 +37,14 @@ border-radius: 12px;
     border: none;
     color: white;
     display: flex;
+    align-items: center;
     gap: 13px;
     position: absolute;
     bottom: 89%;
 }
 
 .support-logo img {
-    background-color: gray;
+    background-color: rgba(128, 128, 128, 0.678);
     border-radius: 12px;
     padding: 3px;
 }

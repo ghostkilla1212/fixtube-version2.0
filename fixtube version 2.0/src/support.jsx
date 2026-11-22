@@ -18,7 +18,7 @@ export default function supportMenu() {
           <div className='support-popup'>
            <button className='support-logo'>
            <img src='/src/assets/logo/icon ordner/customer-support.png' alt='icon'></img>
-           <span>Fixtube support</span>
+           <span>Fixtube Support</span>
            </button>
           </div>
         )}
