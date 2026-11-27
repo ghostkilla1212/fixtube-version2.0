@@ -1,5 +1,6 @@
 .support-btn  {
-background: linear-gradient(276deg, rgba(77, 77, 77, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
+   background: #949292;
+background: linear-gradient(117deg, rgba(148, 146, 146, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
 border-radius: 12px;
     border: none;
     color: white;
@@ -50,29 +51,19 @@ border-radius: 12px;
 }
 
 
-
-
-
-textarea {
-   background-color: gray;
-   color: white;
-    border: none;
-    border-radius: 20px;
-    text-align: center;
-    position: absolute;
-    bottom: 33%;
-    margin-left: 3%;
-}
-
-button {
+.support-popup textarea {
     background-color: gray;
     color: white;
-    border: none;
-    border-radius: 12px;
-    bottom: 40%;
     position: absolute;
-    
+    bottom: 33%;
+    border-radius: 12px;
+    resize: none;
+    font-size: 120%;
 }
+
+
+
+
 
 
 

@@ -23,9 +23,11 @@ export default function supportMenu() {
            <img src='/src/assets/logo/icon ordner/customer-support.png' alt='icon'></img>
            <span>Fixtube Support</span>
            </button>
-           <textarea></textarea>
+           <textarea>
+             Submit your problem
+           </textarea>
            <button onClick={supportButtonClick}>
-            Submit your problem
+            send
            </button>
           </div>
         )}
