@@ -14,6 +14,7 @@ import Draggable from 'react-draggable'; /*hier instaliere ich die react bibliot
 
 
 import Topbutton from './top button.jsx';
+import Slider from './image slider.jsx'
 
 
 
@@ -42,7 +43,7 @@ useEffect(() => {
     
    <button className='btn-color' onClick={() => click("gray")}>Change the background</button>
 
-  
+  <Slider/>
 <Topbutton />
       <SearchBar />
       <SideBar isOpen={isOpen} />
