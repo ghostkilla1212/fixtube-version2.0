@@ -59,9 +59,19 @@ border-radius: 12px;
     border-radius: 12px;
     resize: none;
     font-size: 120%;
+    left: 1%;
 }
 
-
+.btn-support {
+    background: #949292;
+background: linear-gradient(217deg, rgba(148, 146, 146, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
+color: white;
+    position: absolute;
+    bottom: 20%;
+    border: none;
+    border-radius: 12px;
+    left: 1%;
+}
 
 
 

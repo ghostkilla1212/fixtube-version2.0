@@ -26,7 +26,7 @@ export default function supportMenu() {
            <textarea>
              Submit your problem
            </textarea>
-           <button onClick={supportButtonClick}>
+           <button className='btn-support' onClick={supportButtonClick}>
             send
            </button>
           </div>
