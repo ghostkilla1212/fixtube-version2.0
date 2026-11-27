@@ -4,7 +4,9 @@ import './slider.css'
 
 export default function Imageslider() {
      return (
-        <h1>ddd</h1>
+        <div className="gallery-slider">
+            
+        </div>
      )
   
 }
