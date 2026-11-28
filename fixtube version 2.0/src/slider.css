@@ -4,8 +4,9 @@
     background:
         linear-gradient(black, black) padding-box,
         linear-gradient(135deg, #777777, #222222, #999999, #111111) border-box;
-    top: 20%;
-    left: 25%;
+          top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
     position: absolute;
     width: 900px;
     height: 500px;
