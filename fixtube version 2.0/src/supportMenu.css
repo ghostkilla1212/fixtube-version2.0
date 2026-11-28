@@ -28,9 +28,27 @@ border-radius: 12px;
     border-radius: 12px;
     position: fixed;
     top: 30%;
-    right: 35%;
+    right: 30%;
     width: 48%;
-    height: 50%
+    height: 50%;
+    animation: support-popup-open 450ms ease-out; /*sorgt da wie es erscheint wenn man auf den button klickt*/
+}
+
+@keyframes support-popup-open {
+    from {
+        opacity: 0;
+        transform: translateY(-500px) scale(0.12); /*das ist die animation und sorgt wie es kommt beispiel von oben unten */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .support-popup {
+        animation: none;
+    }
 }
 
 .support-logo {
