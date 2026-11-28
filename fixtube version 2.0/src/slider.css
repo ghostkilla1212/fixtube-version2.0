@@ -5,10 +5,10 @@
         linear-gradient(black, black) padding-box,
         linear-gradient(135deg, #777777, #222222, #999999, #111111) border-box;
     top: 20%;
-    left: 38%;
+    left: 25%;
     position: absolute;
     width: 900px;
-    height: 600px;
+    height: 500px;
     overflow: hidden;
     border-radius: 12px;
 }
