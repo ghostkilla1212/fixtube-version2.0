@@ -1,10 +1,6 @@
-.gallery-slider { 
- border: 3px solid transparent;
-    border-radius: 15px;
-    background:
-        linear-gradient(black, black) padding-box,
-        linear-gradient(135deg, #777777, #222222, #999999, #111111) border-box;
-          top: 50%;
+.gallery-slider {
+    border: 3px solid white; 
+top: 50%;
 left: 50%;
 transform: translate(-50%, -50%);
     position: absolute;
