@@ -1,7 +1,15 @@
-.image-container {
-position: absolute;
-}
-
 .gallery-slider {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+     transform: translate(-50%, -50%);
+     border-radius: 12px;
+     overflow: hidden;
+     width: 600px;
+     height: 450px;
+}
+
+.gallery-slider img {
 
 }
+

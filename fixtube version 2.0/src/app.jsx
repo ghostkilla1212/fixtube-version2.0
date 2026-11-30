@@ -9,8 +9,7 @@ import SearchBar from './SearchBar.jsx';
 import SideBar from './sidebar.jsx';
 import logo from '/src/assets/logo/logo.png';
 
-import React, { useRef } from 'react';
-import Draggable from 'react-draggable'; /*hier instaliere ich die react bibliothek und impotiere ich das*/
+import React from 'react';
 
 
 import Topbutton from './top button.jsx';
@@ -23,9 +22,6 @@ import Slider from './image slider.jsx'
 
 export default function App() {
 const [isOpen, setIsOpen] = useState(false);
-const nodeRef = useRef(null) /*nodeRef ist der name, useRef ist ein react hook, null bedeutet dass die searchbar sich nicht bewegt*/
-
-
 const [color, setColor] = useState("black")
 const click = color => {
   setColor(color)
@@ -36,9 +32,7 @@ useEffect(() => {
 })
   return (
     <main>
-      <Draggable nodeRef={nodeRef}>
-      <img ref={nodeRef} src={logo} className="logo" alt="FixTube Logo" />
-      </Draggable>
+      <img src={logo} className="logo" alt="FixTube Logo" />
 
     
    <button className='btn-color' onClick={() => click("gray")}>Change the background</button>
