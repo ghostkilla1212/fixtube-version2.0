@@ -7,7 +7,7 @@ export default function Topbutton() {
     };
     return (
  <button onClick={scrollTop} className="top-btn">
-            <img src="/src/assets/logo/icon ordner/top.png"></img>
+            <img src="/src/assets/logo/icon ordner/top icon.png"></img>
         </button> 
   );
 }
