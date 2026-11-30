@@ -6,7 +6,7 @@ export default function Imageslider() {
    const [currentIndex, setCurrentIndex] = 
    useState(0);
 
-   
+   useEffect(() => {})
      return (
  <div className="gallery-slider">
             <img src="/src/assets/fixtube images/image 1.jpg" alt="image"></img>
