@@ -6,7 +6,13 @@ export default function Imageslider() {
    const [currentIndex, setCurrentIndex] = 
    useState(0);
 
-   useEffect(() => {setInterval})
+   useEffect(() => {
+  const timer = setInterval(() => {
+    setCurrentIndex((prev) => (prev + 1) % 3);
+  }, 3000);
+
+  return () => clearInterval(timer);
+}, []);
      return (
  <div className="gallery-slider">
             <img src="/src/assets/fixtube images/image 1.jpg" alt="image"></img>
