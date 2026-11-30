@@ -11,8 +11,8 @@ function Sidebar(props) {
    <div className='Sidebar-container'>
     <ul>
       <li>
-        <a href=''>Home</a>
-        <a href=''>fixtube premium</a>
+        <a href='https://github.com/ghostkilla1212/fixtube-version2.0'>Home</a>
+        <a href='https://github.com/ghostkilla1212/fixtube-version2.0'>fixtube premium</a>
 
 
          <Login />
