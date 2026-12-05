@@ -7,6 +7,7 @@ import './mobile.css'
 import './top button.css'
 import SearchBar from './SearchBar.jsx';
 import SideBar from './sidebar.jsx';
+import Popup from './popup.jsx';
 import logo from '/src/assets/logo/logo.png';
 
 import React from 'react';
@@ -37,6 +38,7 @@ useEffect(() => {
     
    <button className='btn-color' onClick={() => click("gray")}>Change the background</button>
 
+<Popup />
   <Slider/>
 <Topbutton />
       <SearchBar />
