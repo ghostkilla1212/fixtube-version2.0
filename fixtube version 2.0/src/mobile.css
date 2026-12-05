@@ -77,6 +77,10 @@
    .gallery-slider {
     display: none;
    }
+
+   .top-btn {
+    display: none;
+   }
 }
 
 /*tablet css*/
