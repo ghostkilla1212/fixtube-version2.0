@@ -1,17 +1,19 @@
 import './Popup.css'
+import React from 'react';
 
 export default function Popup() {
   return (
-    <dialog className="main-popup">
+    <dialog open className="main-popup">
         <header className="popup-header">
-
+          <h1></h1>
         </header>
 
         <div className="popup-content">
 
         </div>
 
-        <button className="popup-close-button">Close</button>
+       <button className="google-button">Google</button>
+       <button className="continue-button">Continue</button>
     </dialog>
   )
 }
