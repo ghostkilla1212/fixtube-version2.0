@@ -15,9 +15,11 @@ export default function Imageslider() {
 }, []);
      return (
  <div className="gallery-slider">
+  <div className="slider" style={{ transform: `translateX(-${currentIndex * 100}%)` }}>
             <img src="/src/assets/fixtube images/image 1.jpg" alt="image"></img>
             <img src="/src/assets/fixtube images/image 2.jpg" alt="image"></img>
             <img src="/src/assets/fixtube images/image 3.jpg" alt="image"></img>
+        </div>
         </div>
      )
   
