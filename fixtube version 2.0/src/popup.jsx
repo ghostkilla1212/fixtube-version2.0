@@ -5,7 +5,7 @@ export default function Popup() {
   return (
     <dialog open className="main-popup">
         <header className="popup-header">
-          <h1></h1>
+          <img src="/src/assets/logo/logo.png" alt="FixTube Logo"/>
         </header>
 
         <div className="popup-content">
