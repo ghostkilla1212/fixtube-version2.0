@@ -9,7 +9,9 @@ export default function Popup() {
         </header>
 
         <div className="popup-content">
-
+          <h1>Welcome to Fixtube</h1>
+          <p>Enjoy videos that you like and unwind</p>
+          <p>Have fun 😂</p>
         </div>
 
        <button className="google-button">Google</button>
