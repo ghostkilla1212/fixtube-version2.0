@@ -1,7 +1,8 @@
 import './Popup.css'
-import React from 'react';
+import React, { useState } from 'react';
 
 export default function Popup() {
+  
   return (
     <dialog open className="main-popup">
         <header className="popup-header">
@@ -14,8 +15,14 @@ export default function Popup() {
           <p>Have fun 😂</p>
         </div>
 
-       <button className="google-button">Google</button>
-       <button className="continue-button">Continue</button>
+<div className="popup-buttons">
+<button  className="google-button">
+  <a href="https://www.google.com/">
+    Google
+  </a>
+</button>
+    <button className="continue-button">Continue</button>
+</div>
     </dialog>
   )
 }
