@@ -5,10 +5,12 @@ export default function Popup() {
   const [isOpen, setIsOpen] = useState(true);
   
   return (
-    <dialog open className="main-popup">
-        <header className="popup-header">
-          <img src="/src/assets/logo/logo.png" alt="FixTube Logo"/>
-        </header>
+    <div>
+      {isOpen && (
+        <dialog open className="main-popup">
+          <header className="popup-header">
+            <img src="/src/assets/logo/logo.png" alt="FixTube Logo"/>
+          </header>
 
         <div className="popup-content">
           <h1>Welcome to Fixtube</h1>
@@ -22,9 +24,13 @@ export default function Popup() {
     Google
   </a>
 </button>
-    <button className="continue-button">Continue</button>
+    <button onClick={() => setIsOpen(false)} className="continue-button">
+      continue
+    </button>
 </div>
     </dialog>
+     )}
+    </div>
   )
 }
   
