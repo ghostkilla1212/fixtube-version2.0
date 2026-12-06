@@ -2,6 +2,7 @@ import './Popup.css'
 import React, { useState } from 'react';
 
 export default function Popup() {
+  const [isOpen, setIsOpen] = useState(true);
   
   return (
     <dialog open className="main-popup">
@@ -26,3 +27,16 @@ export default function Popup() {
     </dialog>
   )
 }
+  
+
+  
+
+
+
+
+    
+  
+  
+
+  
+
