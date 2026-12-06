@@ -81,6 +81,23 @@
    .top-btn {
     display: none;
    }
+
+   .popup-header img {
+    max-width: 80%;
+   }
+
+   .popup-content h1 {
+    font-size: 80%;
+   }
+
+   .popup-content p {
+    font-size: 50%;
+   }
+
+   .popup-buttons {
+    flex-direction: column;
+    gap: 22px;
+   }
 }
 
 /*tablet css*/
