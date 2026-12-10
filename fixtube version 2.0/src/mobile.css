@@ -5,6 +5,8 @@
 
     body {
         background-color: #000;
+         -webkit-user-select: none; /* Wichtig für Safari & iOS (iPhone) */
+    user-select: none;         /* Standard für Android & moderne Browser */
     }
 
     .logo {
@@ -98,6 +100,8 @@
     flex-direction: column;
     gap: 22px;
    }
+
+
 }
 
 /*tablet css*/
@@ -106,6 +110,10 @@
 /* TABLET ANPASSUNG */
 
 @media (min-width: 769px) and (max-width: 1024px) {
+    body {
+         -webkit-user-select: none; /* Wichtig für Safari & iOS (iPhone) */
+    user-select: none;  
+    }
 
     .logo {
         width: 160px;
@@ -167,6 +175,8 @@
     .gallery-slider {
         display: none;
     }
+
+
 
 }
 

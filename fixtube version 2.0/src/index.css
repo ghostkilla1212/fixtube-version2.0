@@ -1,5 +1,3 @@
-
-
 .logo {
   width: 200px;
   position: absolute;
@@ -18,6 +16,10 @@ margin-left: 93%;
 position: absolute;
 top:  10%;
 cursor: pointer;
+}
+
+::selection {
+  background-color: gray; /* Hintergrundfarbe der Markierung */
 }
 
 
