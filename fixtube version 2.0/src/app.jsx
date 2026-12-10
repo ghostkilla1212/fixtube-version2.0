@@ -15,6 +15,7 @@ import React from 'react';
 
 import Topbutton from './top button.jsx';
 import Slider from './image slider.jsx'
+import menuIcon from './assets/logo/icon ordner/menu icon.png';
 
 
 
@@ -44,7 +45,7 @@ useEffect(() => {
       <SearchBar />
       <SideBar isOpen={isOpen} />
        <button  className='Sidebar-container-btn' onClick={() => setIsOpen(!isOpen)}>
-        <img className='sidebar-container-btn' src='/src/assets/logo/icon ordner/menu icon.png'></img>
+        <img className='sidebar-container-btn' src={menuIcon}></img>
        </button>
     </main>
   );

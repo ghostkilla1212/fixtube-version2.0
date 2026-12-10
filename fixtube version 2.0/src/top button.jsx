@@ -1,3 +1,5 @@
+import topIcon from './assets/logo/icon ordner/top icon.png';
+
 export default function Topbutton() {
     const scrollTop = () => {
         window.scrollTo({
@@ -7,7 +9,7 @@ export default function Topbutton() {
     };
     return (
  <button onClick={scrollTop} className="top-btn">
-            <img src="/src/assets/logo/icon ordner/top icon.png"></img>
+            <img src={topIcon}></img>
         </button> 
   );
 }

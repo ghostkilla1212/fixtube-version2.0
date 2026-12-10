@@ -1,0 +1,11 @@
+{
+  "installCommand": "npm --prefix \"fixtube version 2.0\" install",
+  "buildCommand": "npm --prefix \"fixtube version 2.0\" run build",
+  "outputDirectory": "fixtube version 2.0/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

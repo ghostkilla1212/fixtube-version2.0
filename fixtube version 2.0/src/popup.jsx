@@ -1,5 +1,6 @@
 import './Popup.css'
 import React, { useState } from 'react';
+import popupLogo from './assets/logo/logo.png';
 
 export default function Popup() {
   const [isOpen, setIsOpen] = useState(true);
@@ -9,7 +10,7 @@ export default function Popup() {
       {isOpen && (
         <dialog open className="main-popup">
           <header className="popup-header">
-            <img src="/src/assets/logo/logo.png" alt="FixTube Logo"/>
+            <img src={popupLogo} alt="FixTube Logo"/>
           </header>
 
         <div className="popup-content">

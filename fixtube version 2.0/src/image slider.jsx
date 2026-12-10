@@ -1,5 +1,8 @@
 import './slider.css'
 import React, { useState, useEffect } from 'react';
+import imageOne from './assets/fixtube images/image 1.jpg';
+import imageTwo from './assets/fixtube images/image 2.jpg';
+import imageThree from './assets/fixtube images/image 3.jpg';
 
 
 export default function Imageslider() {
@@ -16,9 +19,9 @@ export default function Imageslider() {
      return (
  <div className="gallery-slider">
   <div className="slider" style={{ transform: `translateX(-${currentIndex * 100}%)` }}>
-            <img src="/src/assets/fixtube images/image 1.jpg" alt="image"></img>
-            <img src="/src/assets/fixtube images/image 2.jpg" alt="image"></img>
-            <img src="/src/assets/fixtube images/image 3.jpg" alt="image"></img>
+            <img src={imageOne} alt="image"></img>
+            <img src={imageTwo} alt="image"></img>
+            <img src={imageThree} alt="image"></img>
         </div>
         </div>
      )
