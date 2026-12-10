@@ -9,10 +9,6 @@ import SearchBar from './SearchBar.jsx';
 import SideBar from './sidebar.jsx';
 import Popup from './popup.jsx';
 import logo from '/src/assets/logo/logo.png';
-
-import React from 'react';
-
-
 import Topbutton from './top button.jsx';
 import Slider from './image slider.jsx'
 import menuIcon from './assets/logo/icon ordner/menu icon.png';
