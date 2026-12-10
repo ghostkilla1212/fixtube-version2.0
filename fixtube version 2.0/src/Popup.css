@@ -10,7 +10,7 @@
 }
 
 .popup-header img {
-    width: 400px;
+    width: 500px;
   display: block;
     margin: 0 auto;
 }
@@ -19,7 +19,7 @@
     text-align: center;
     color: #fff;
     font-size: 33px;
-     font-family: "Cormorant", serif;
+    font-family: "Frijole", system-ui;
 }
 
 .popup-buttons {

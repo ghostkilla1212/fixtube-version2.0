@@ -21,7 +21,7 @@ export default function Popup() {
 <div className="popup-buttons">
 <button  className="google-button">
   <a href="https://www.google.com/">
-    Google
+    Back
   </a>
 </button>
     <button onClick={() => setIsOpen(false)} className="continue-button">
