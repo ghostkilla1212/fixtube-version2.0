@@ -36,6 +36,7 @@ border: none;
 border-radius: 12px;
 cursor: pointer;
 font-size: 20px;
+font-family: "Kranky", serif;
 }
 
 .continue-button {
@@ -47,6 +48,7 @@ box-shadow: 2px -4px 59px -2px rgba(145, 144, 144, 0.5);
     cursor: pointer;
     font-size: 20px;
     color: white;
+    font-family: "Kranky", serif;
 }
 
 a {
