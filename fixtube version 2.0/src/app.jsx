@@ -1,16 +1,16 @@
 import { useState, useEffect} from 'react';  // 1. useState hier dazuholen
 import './index.css';
-import './Searchbar.css';
-import './sideBar.css';
-import './login.css';
-import './mobile.css'
-import './top button.css'
-import SearchBar from './SearchBar.jsx';
-import SideBar from './sidebar.jsx';
-import Popup from './popup.jsx';
-import logo from '/src/assets/logo/logo.png';
-import Topbutton from './top button.jsx';
-import Slider from './image slider.jsx'
+import './searchbar/Searchbar.css';
+import './sidebar/sideBar.css';
+import './login/login.css';
+import './mobile/mobile.css'
+import './top button/top button.css'
+import SearchBar from './searchbar/SearchBar.jsx';
+import SideBar from './sidebar/sidebar.jsx';
+import Popup from './popup/popup.jsx';
+import logo from './assets/logo/logo.png';
+import Topbutton from './top button/top button.jsx';
+import Slider from './image slider/image slider.jsx'
 import menuIcon from './assets/logo/icon ordner/menu icon.png';
 
 

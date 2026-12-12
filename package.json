@@ -1,4 +1,9 @@
 {
+  "scripts": {
+    "dev": "npm --prefix \"fixtube version 2.0\" run dev",
+    "build": "npm --prefix \"fixtube version 2.0\" run build",
+    "preview": "npm --prefix \"fixtube version 2.0\" run preview"
+  },
   "dependencies": {
     "i18next": "^27.2.4",
     "react": "^19.3.1",

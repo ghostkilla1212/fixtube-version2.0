@@ -1,4 +1,4 @@
-import topIcon from './assets/logo/icon ordner/top icon.png';
+import topIcon from '../assets/logo/icon ordner/top icon.png';
 
 export default function Topbutton() {
     const scrollTop = () => {

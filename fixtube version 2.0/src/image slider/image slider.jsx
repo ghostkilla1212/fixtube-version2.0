@@ -1,8 +1,8 @@
 import './slider.css'
 import React, { useState, useEffect } from 'react';
-import imageOne from './assets/fixtube images/image 1.jpg';
-import imageTwo from './assets/fixtube images/image 2.jpg';
-import imageThree from './assets/fixtube images/image 3.jpg';
+import imageOne from '../assets/fixtube images/image 1.jpg';
+import imageTwo from '../assets/fixtube images/image 2.jpg';
+import imageThree from '../assets/fixtube images/image 3.jpg';
 
 
 export default function Imageslider() {

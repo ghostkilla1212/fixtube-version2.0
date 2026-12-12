@@ -1,6 +1,6 @@
 import React from 'react';
-import Login from './login.jsx';
-import SupportMenu from './support.jsx'
+import Login from '../login/login.jsx';
+import SupportMenu from '../assets/support/support.jsx'
 
 
 function Sidebar(props) {

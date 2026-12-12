@@ -1,6 +1,6 @@
 import './Popup.css'
 import React, { useState } from 'react';
-import popupLogo from './assets/logo/logo.png';
+import popupLogo from '../assets/logo/logo.png';
 
 export default function Popup() {
   const [isOpen, setIsOpen] = useState(true);
