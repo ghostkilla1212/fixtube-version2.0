@@ -5,7 +5,7 @@ text-align: center;
 .searchbar-input {
   background: #706e6e;
 background: linear-gradient(123deg, rgba(112, 110, 110, 0.94) 0%, rgba(0, 0, 0, 1) 29%);
-    color: white;
+    color: #ffffff;
     padding: 17px;
     width: 400px;
     border: none;
