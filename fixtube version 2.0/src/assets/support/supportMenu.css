@@ -79,6 +79,7 @@
 }
 
 .btn-support {
+  cursor: pointer;
   background: linear-gradient(217deg, rgba(148, 146, 146, 0.94) 0%, #000 100%);
   color: white;
   position: absolute;
