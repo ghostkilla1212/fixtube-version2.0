@@ -30,4 +30,8 @@
   .gallery-slider {
     display: none !important;
   }
+
+  .main-popup {
+    display: none;
+  }
 }
