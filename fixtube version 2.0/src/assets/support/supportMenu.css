@@ -69,7 +69,8 @@
 }
 
 .support-popup  textarea {
-  background-color: rgb(92, 91, 91);
+  background-color: rgb(156, 149, 149);
+  color: white;
   position: absolute;
   bottom: 33%;
   border-radius: 12px;
