@@ -1,39 +1,33 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import './supportMenu.css';
 import supportIcon from '../logo/icon ordner/customer-support.png';
 
-
-export default function supportMenu() {
+export default function SupportMenu() {
   const [isOpen, setIsOpen] = useState(false);
+
   function supportButtonClick() {
-    alert('Your problem has been submitted')
+    alert('Your problem has been submitted');
   }
-  
 
-      return (
-        <div className='support-btn'>
- <button className='support-btn' onClick={() => setIsOpen(!isOpen)}>
-          <img src={supportIcon} alt='icon'></img>
-          <span>Support</span>
-        </button>
+  return (
+    <div className="support-menu">
+      <button className="support-btn" onClick={() => setIsOpen(!isOpen)}>
+        <img src={supportIcon} alt="Support" />
+        <span>Support</span>
+      </button>
 
-
-        {isOpen && (
-          <div className='support-popup'>
-           <button className='support-logo'>
-           <img src={supportIcon} alt='icon'></img>
-           <span>Fixtube Support</span>
-           </button>
-           <textarea>
-             Submit your problem
-           </textarea>
-           <button className='btn-support' onClick={supportButtonClick}>
-            send
-           </button>
+      {isOpen && (
+        <div className="support-popup">
+          <div className="support-logo">
+            <img src={supportIcon} alt="" />
+            <span>Fixtube Support</span>
           </div>
-        )}
-
-
+          <textarea placeholder="Submit your problem" />
+          <button className="btn-support" onClick={supportButtonClick}>
+            Send
+          </button>
         </div>
-  ); 
+      )}
+    </div>
+  );
 }

@@ -1,102 +1,89 @@
-.support-btn  {
-   background: #949292;
-background: linear-gradient(117deg, rgba(148, 146, 146, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
-border-radius: 12px;
-    border: none;
-    color: white;
-    font-size: 110%;
-    position: absolute;
-    bottom: 1%;
-    display: flex;
-    gap: 10px;
-    cursor: pointer;
+.support-menu {
+  position: absolute;
+  bottom: 1%;
+}
+
+.support-btn {
+  background: linear-gradient(117deg, rgba(148, 146, 146, 0.94) 0%, #000 100%);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 110%;
 }
 
 .support-btn img {
-    width: 23px;
+  width: 23px;
 }
 
-
-/*button css ⬆️⬆️*/
-/*popup css⬇️⬇️ */
-
-
 .support-popup {
-        background: 
-        radial-gradient(ellipse at top, #303030 0%, transparent 65%),
-        linear-gradient(145deg, #080808 0%, #171717 50%, #101010 100%);
-    border-radius: 12px;
-    position: fixed;
-    top: 30%;
-    right: 30%;
-    width: 48%;
-    height: 50%;
-    animation: support-popup-open 450ms ease-out; /*sorgt da wie es erscheint wenn man auf den button klickt*/
+  background:
+    radial-gradient(ellipse at top, #303030 0%, transparent 65%),
+    linear-gradient(145deg, #080808 0%, #171717 50%, #101010 100%);
+  border-radius: 12px;
+  position: fixed;
+  top: 30%;
+  right: 30%;
+  width: 48%;
+  height: 50%;
+  animation: support-popup-open 450ms ease-out;
 }
 
 @keyframes support-popup-open {
-    from {
-        opacity: 0;
-        transform: translateY(-500px) scale(0.12); /*das ist die animation und sorgt wie es kommt beispiel von oben unten */
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
+  from {
+    opacity: 0;
+    transform: translateY(-500px) scale(0.12);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .support-popup {
-        animation: none;
-    }
+  .support-popup {
+    animation: none;
+  }
 }
 
 .support-logo {
-    background: none;
-    border: none;
-    color: white;
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    position: absolute;
-    bottom: 89%;
+  background: none;
+  border: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  position: absolute;
+  bottom: 89%;
 }
 
 .support-logo img {
-    background-color: rgba(128, 128, 128, 0.678);
-    border-radius: 12px;
-    padding: 3px;
+  background-color: rgba(128, 128, 128, 0.678);
+  border-radius: 12px;
+  padding: 3px;
+  width: 3%;
 }
 
-
-/*popup code usw ⬆️⬆️*/
-/*support code⬇️⬇️*/
-
 .support-popup textarea {
-    background-color: gray;
-    color: white;
-    position: absolute;
-    bottom: 33%;
-    border-radius: 12px;
-    resize: none;
-    font-size: 120%;
-    left: 1%;
+  background-color: gray;
+  color: white;
+  position: absolute;
+  bottom: 33%;
+  border-radius: 12px;
+  resize: none;
+  font-size: 120%;
+  left: 1%;
 }
 
 .btn-support {
-    background: #949292;
-background: linear-gradient(217deg, rgba(148, 146, 146, 0.94) 0%, rgba(0, 0, 0, 1) 100%);
-color: white;
-    position: absolute;
-    bottom: 20%;
-    border: none;
-    border-radius: 12px;
-    left: 1%;
+  background: linear-gradient(217deg, rgba(148, 146, 146, 0.94) 0%, #000 100%);
+  color: white;
+  position: absolute;
+  bottom: 20%;
+  border: none;
+  border-radius: 12px;
+  left: 1%;
 }
-
-
-
-
-
-
-
