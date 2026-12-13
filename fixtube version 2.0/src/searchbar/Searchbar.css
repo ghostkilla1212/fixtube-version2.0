@@ -3,16 +3,17 @@ text-align: center;
 }
 
 .searchbar-input {
-  background: #706e6e;
-background: linear-gradient(123deg, rgba(112, 110, 110, 0.94) 0%, rgba(0, 0, 0, 1) 29%);
-    color: #ffffff;
+  background: none;
     padding: 17px;
     width: 400px;
     border: none;
-    border: 2px solid rgba(112, 110, 110, 0.94);
+    border: 2px solid white;
     border-radius: 22px;
     outline: none;
+    color: white;
 }
+
+
 
 
 .searchbar-button {
