@@ -23,6 +23,32 @@
 }
 
 
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+
+  .category-container {
+    position: absolute;
+    top: 88%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 35px;
+    width: 90%;
+  }
+
+  .style-btn {
+    padding: 10px 22px;
+    font-size: 15px;
+    border-radius: 12px;
+    white-space: nowrap;
+  }
+
+}
+
+
 @media screen and (max-width: 900px) and (orientation: landscape) {
 
   .category-container,
