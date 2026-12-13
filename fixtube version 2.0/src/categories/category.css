@@ -13,4 +13,5 @@ background: linear-gradient(193deg, rgba(0, 0, 0, 0.94) 0%, rgba(66, 65, 65, 1) 
 border: 1px solid gray;
 border-radius: 13px;
 font-size: 300%;
+padding-inline: calc();
 }
