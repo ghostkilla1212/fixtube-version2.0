@@ -11,6 +11,7 @@ import Popup from './popup/popup.jsx';
 import logo from './assets/logo/logo.png';
 import Topbutton from './top button/top button.jsx';
 import Slider from './image slider/image slider.jsx'
+import Categories from './categories/categories.jsx'
 import menuIcon from './assets/logo/icon ordner/menu icon.png';
 
 
@@ -35,7 +36,10 @@ useEffect(() => {
     
    <button className='btn-color' onClick={() => click("gray")}>Change the background</button>
 
+
+
 <Popup />
+<Categories />
   <Slider/>
 <Topbutton />
       <SearchBar />
