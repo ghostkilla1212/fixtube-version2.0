@@ -264,7 +264,9 @@
         display: none;
     }
 
-   
+   .main-popup {
+    display: none;
+   }
 }
 
 }
