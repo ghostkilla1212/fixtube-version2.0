@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './supportMenu.css';
-import supportIcon from '../logo/icon ordner/customer-support.png';
+import supportIcon from '../assets/logo/icon ordner/customer-support.png';
 
 export default function SupportMenu() {
   const [isOpen, setIsOpen] = useState(false);
