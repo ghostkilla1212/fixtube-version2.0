@@ -9,7 +9,6 @@
     display: flex;
     justify-content: center;
     align-items: center;
-
     gap: 10px;
     width: 95%;
     flex-wrap: nowrap;
@@ -29,9 +28,5 @@
   .category-container,
   .gallery-slider {
     display: none !important;
-  }
-
-  .main-popup {
-    display: none;
   }
 }
