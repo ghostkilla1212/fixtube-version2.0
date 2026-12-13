@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './supportMenu.css';
-import supportIcon from '../logo/icon ordner/customer-support.png';
+import supportIcon from '../assets/logo/icon ordner/customer-support.png';
 
 export default function SupportMenu() {
   const [isOpen, setIsOpen] = useState(false);
@@ -20,7 +20,7 @@ export default function SupportMenu() {
         <div className="support-popup">
           <div className="support-logo">
             <img src={supportIcon} alt="" />
-            <span>Fixtube Support</span>
+            <span>Fixtube Support 247 online</span>
           </div>
           <textarea placeholder="Submit your problem" />
           <button className="btn-support" onClick={supportButtonClick}>
