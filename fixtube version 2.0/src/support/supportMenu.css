@@ -4,7 +4,7 @@
 }
 
 .support-btn {
-  background: linear-gradient(117deg, rgba(148, 146, 146, 0.94) 0%, #000 100%);
+  background: none;
   border: none;
   border-radius: 12px;
   color: white;
@@ -20,9 +20,7 @@
 }
 
 .support-popup {
-  background:
-    radial-gradient(ellipse at top, #303030 0%, transparent 65%),
-    linear-gradient(145deg, #080808 0%, #171717 50%, #101010 100%);
+ background: rgb(0, 0, 0);
   border-radius: 12px;
   position: fixed;
   top: 30%;

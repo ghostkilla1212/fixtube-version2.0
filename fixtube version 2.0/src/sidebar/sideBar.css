@@ -1,7 +1,6 @@
 .Sidebar-container {
 position: absolute;
-background: #242424;
-background: linear-gradient(276deg, rgba(36, 36, 36, 1) 0%, rgba(0, 0, 0, 1) 100%);
+background: rgba(255, 255, 255, 0.308);
 width: 18%;
 height: 55%;
 top: 10%;

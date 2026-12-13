@@ -124,6 +124,8 @@
         top: 5px;
     }
 
+    
+
     .login-container .login-container {
         margin-left: 50%;
     }
@@ -264,9 +266,7 @@
     display: none;
    }
 
-    .main-popup {
-        display: none;
-    }
+
 }
 
 }
