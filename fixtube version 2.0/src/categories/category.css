@@ -1,4 +1,4 @@
-.category-container {
+.category-container  {
   position: absolute;
   top: 90%;
   left: 50%;
@@ -6,17 +6,24 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 143px;
-  z-index: 10;
+  gap: 200px;
 }
+
+
 
 .style-btn {
   background-color: #2a2a33;
-  border: 1px solid gray;
+  border: 2px solid gray;
   border-radius: 12px;
   padding: 10px 30px;
   color: white;
   cursor: pointer;
+}
+
+.style-btn:hover {
+   transition: all 0.3s ease; 
+   outline: 2px solid #ffffff;
+  border-color:  white;
 }
 
 

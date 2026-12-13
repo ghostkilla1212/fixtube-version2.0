@@ -1,0 +1,25 @@
+@media (max-width: 768px) {
+
+  .category-container {
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+    width: 95%;
+    flex-wrap: nowrap;
+  }
+
+  .style-btn {
+    padding: 8px 20px;
+    font-size: 12px;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+
+}
