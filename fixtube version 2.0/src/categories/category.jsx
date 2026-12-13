@@ -1,13 +1,13 @@
-import { useState } from "react";
 import './category.css';
+import '../mobile/category.mobile.css';
+
 
 export default function Categories() {
   return (
     <div className="category-container">
-      <button className="style-btn">1900</button>
-      <button className="style-btn">1920</button>
-      <button className="style-btn">1940</button>
-      <button className="style-btn">1950</button>
+      <button className="style-btn">Horror</button>
+      <button className="style-btn">Action</button>
+      <button className="style-btn">Funny</button>
       <button className="style-btn">Chartoon</button>
     </div>
   );
