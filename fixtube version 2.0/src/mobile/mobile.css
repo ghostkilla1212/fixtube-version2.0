@@ -264,6 +264,9 @@
         display: none;
     }
 
+    .gallery-slider {
+        display: none;
+    }
 }
 
 }
