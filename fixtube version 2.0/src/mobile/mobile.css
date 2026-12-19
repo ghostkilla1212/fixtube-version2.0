@@ -59,6 +59,8 @@
         height: 70%;
         top: 12%;
         margin-left: 12%;
+        background: #030303;
+       background: linear-gradient(190deg, rgba(3, 3, 3, 1) 61%, rgba(163, 163, 163, 1) 100%);
     }
 
     .Sidebar-container-btn img {
