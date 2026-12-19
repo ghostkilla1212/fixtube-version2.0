@@ -1,5 +1,5 @@
 body {
-  background-color: black;
+    background: radial-gradient(circle at center, #18181B 0%, #0A0A0A 55%, #030303 100%);
 }
 .logo {
   width: 200px;

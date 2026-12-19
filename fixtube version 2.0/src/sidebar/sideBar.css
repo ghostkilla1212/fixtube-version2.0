@@ -1,6 +1,6 @@
 .Sidebar-container {
 position: absolute;
-background: rgba(255, 255, 255, 0.308);
+background: none;
 width: 18%;
 height: 55%;
 top: 10%;
@@ -29,7 +29,7 @@ animation: menu-open 300ms ease-out;
 .Sidebar-container-btn img {
     width: 5%;
       position: absolute;
-    top: 10px;
+    top: 1px;
     right: 10px;
 }
 

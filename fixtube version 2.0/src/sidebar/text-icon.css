@@ -1,0 +1,13 @@
+.text-icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    gap: 8px;
+    padding: 4%;
+}
+
+.text-icon-btn img {
+    width: 20px;
+}

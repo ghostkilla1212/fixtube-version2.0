@@ -12,8 +12,9 @@
 
 
 .style-btn {
-  background: none;
-  border: 1px solid white;
+  background: #030303;
+background: linear-gradient(190deg, rgba(3, 3, 3, 1) 12%, rgba(163, 163, 163, 1) 100%);
+  border: 2px solid gray;
   border-radius: 12px;
   padding: 10px 30px;
   color: white;
@@ -22,8 +23,8 @@
 
 .style-btn:hover {
    transition: all 0.3s ease; 
-   outline: 2px solid green;
-  border-color:  green;
+   outline: 2px solid white;
+  border-color:  white;
 }
 
 
