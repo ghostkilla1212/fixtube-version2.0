@@ -1,4 +1,4 @@
-import { useState, useEffect} from 'react';  // 1. useState hier dazuholen
+import { useState } from 'react';
 import './index.css';
 import './searchbar/Searchbar.css';
 import './sidebar/sideBar.css';
@@ -21,20 +21,11 @@ import menuIcon from './assets/logo/icon ordner/menu icon.png';
 
 export default function App() {
 const [isOpen, setIsOpen] = useState(false);
-const [color, setColor] = useState("black")
-const click = color => {
-  setColor(color)
-}
-
-useEffect(() => {
-  document.body.style.backgroundColor = color
-})
   return (
     <main>
       <img src={logo} className="logo" alt="FixTube Logo" />
 
     
-   <button className='btn-color' onClick={() => click("gray")}>Change the background</button>
 
 
 

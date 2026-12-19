@@ -72,10 +72,6 @@
         flex-direction: column;
     }
 
-   .btn-color {
-    display: none;
-   } 
-
    .gallery-slider {
     max-width: 90%;
    }
@@ -172,10 +168,6 @@
     .Sidebar-container li a {
         display: flex;
         flex-direction: column;
-    }
-
-    .btn-color {
-        display: none;
     }
 
     .gallery-slider {

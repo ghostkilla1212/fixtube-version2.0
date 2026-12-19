@@ -1,3 +1,6 @@
+body {
+  background-color: black;
+}
 .logo {
   width: 200px;
   position: absolute;
@@ -6,19 +9,7 @@
   border-radius: 154px;
 }
 
-.btn-color {
- background: none;
-color: white;
-border: none;
-border-radius: 12px;
-padding: 13px;
-margin-left: 93%;
-position: absolute;
-top:  10%;
-cursor: pointer;
-font-family: "Smythe", system-ui;
-font-size: 16px;
-}
+
 
 ::selection {
   background-color: gray; /* Hintergrundfarbe der Markierung */
