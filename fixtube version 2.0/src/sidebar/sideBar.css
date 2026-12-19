@@ -9,6 +9,12 @@ margin-left: 81%;
 animation: menu-open 300ms ease-out;
 }
 
+.Sidebar-container ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
 @keyframes menu-open {
     from {
         opacity: 0;
