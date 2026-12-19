@@ -13,12 +13,12 @@ function Sidebar(props) {
     <ul>
       <li>
         <button className='text-icon-btn'>
-          <img src='/src/assets/logo/icon ordner/home.png' alt='icon'></img>
+          <img src='./src/assets/logo/icon ordner/home.png' alt='icon'></img>
            <a href='https://github.com/ghostkilla1212/fixtube-version2.0'>Home</a>
         </button>
        
        <button className='text-icon-btn'>
-         <img src='/src/assets/logo/icon ordner/crown.png' alt='icon'></img>
+         <img src='./src/assets/logo/icon ordner/crown.png' alt='icon'></img>
          <a href='https://github.com/ghostkilla1212/fixtube-version2.0'>fixtube premium</a>
        </button>
 
