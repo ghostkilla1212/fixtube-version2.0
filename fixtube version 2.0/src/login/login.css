@@ -3,8 +3,9 @@
 }
 
 .login-container input {
-    background: none;
-     border: none;
+    background: #292929;
+background: radial-gradient(circle, rgba(41, 41, 41, 0.94) 7%, rgba(66, 65, 65, 1) 100%);
+    border: 3px solid gray;
      border-radius: 12px;
      display: block;
      margin-bottom: 12px;
@@ -13,15 +14,17 @@
 }
 
 .login-container ::placeholder  {
-    color: white;
+    color: rgb(255, 255, 255);
 }
 
 .login-container button {
-   background: none;
-  border: none;
+   background: #292929;
+background: radial-gradient(circle, rgba(41, 41, 41, 0.94) 7%, rgba(66, 65, 65, 1) 100%);
+  border: 2px solid gray;
  border-radius: 12px;
  color: white;
  cursor: pointer;
+ padding: 10px 100px;
 }
 
 .login-container p {
@@ -35,8 +38,8 @@
 
 
 .profile-container input {
-    background: none;
-    color: gray;
+    background: gray;
+    color: rgb(255, 255, 255);
 }
 
 

@@ -3,11 +3,11 @@ text-align: center;
 }
 
 .searchbar-input {
-  background: none;
+ background: #000000;
+background: radial-gradient(circle, rgba(0, 0, 0, 0.94) 57%, rgba(66, 65, 65, 1) 100%);
     padding: 17px;
     width: 400px;
-    border: none;
-    border: 2px solid white;
+    border: 2px solid gray;
     border-radius: 22px;
     outline: none;
     color: white;
