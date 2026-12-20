@@ -15,10 +15,6 @@ import Categories from './categories/category.jsx';
 import menuIcon from './assets/logo/icon ordner/menu icon.png';
 
 
-
-
-
-
 export default function App() {
 const [isOpen, setIsOpen] = useState(false);
   return (
@@ -26,8 +22,6 @@ const [isOpen, setIsOpen] = useState(false);
       <img src={logo} className="logo" alt="FixTube Logo" />
 
     
-
-
 
 <Popup />
 <Categories />
