@@ -1,6 +1,6 @@
 import React from 'react';
 import Login from '../login/login.jsx';
-import SupportMenu from '../support/support.jsx'
+import LegalNoticeMenu from '../legal-notice/legalNotice.jsx'
 import homeIcon from '../assets/logo/icon ordner/home.png';
 import crownIcon from '../assets/logo/icon ordner/crown.png';
 import './text-icon.css';
@@ -26,7 +26,7 @@ function Sidebar(props) {
 
 
          <Login />
-         <SupportMenu />
+         <LegalNoticeMenu />
       </li>
     </ul>
    </div>
