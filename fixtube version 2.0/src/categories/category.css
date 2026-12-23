@@ -5,26 +5,39 @@
   transform: translateX(-50%);
   display: flex;
   justify-content: center;
+  gap: 130px;
   align-items: center;
-  gap: 200px;
 }
 
+.category-container.category-container-active { 
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
+  padding: 3%;
+  gap: 12px;
+}
 
+main:has(.movie-results) .gallery-slider,
+main:has(.movie-results) .searchbar-container {
+  display: none;
+}
 
 .style-btn {
   background: #030303;
 background: linear-gradient(190deg, rgba(3, 3, 3, 1) 12%, rgba(163, 163, 163, 1) 100%);
-  border: 3px solid gray;
+  border: 2px solid gray;
   border-radius: 12px;
   padding: 10px 30px;
   color: white;
   cursor: pointer;
 }
 
+
+
 .style-btn:hover {
    transition: all 0.3s ease; 
    outline: 2px solid white;
   border-color:  white;
 }
-
 
