@@ -5,6 +5,7 @@ import VideoPlayer from './video-player.jsx';
 import '../mobile/category.mobile.css';
 import '../mobile/video-cards.mobile.css';
 import CartoonCategory, { CartoonCategoryButton } from './cartoon/CartoonCategory.jsx';
+import Top10 from '../top10/top10.jsx';
 
 const categories = [
   { name: 'Horror', subject: 'horror' },
@@ -291,6 +292,7 @@ export default function Categories() {
             onClick={() => selectCategory('Cartoon')}
           />
         </div>
+        <Top10 movies={featuredMovies} />
         {activeCategory === 'Cartoon' ? (
           <CartoonCategory />
         ) : activeCategory ? (
