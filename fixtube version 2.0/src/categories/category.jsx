@@ -4,79 +4,85 @@ import './video-cards.css';
 import VideoPlayer from './video-player.jsx';
 import '../mobile/category.mobile.css';
 import '../mobile/video-cards.mobile.css';
+import CartoonCategory, { CartoonCategoryButton } from './cartoon/CartoonCategory.jsx';
 
 const categories = [
   { name: 'Horror', subject: 'horror' },
   { name: 'Action', subject: 'action' },
   { name: 'Funny', subject: 'comedy' },
-  { name: 'Cartoon', subject: 'animation' },
 ];
 
 const featuredMovies = [
   {
-    title: 'The Haunted Curiosity Shop',
-    year: 1901,
+    title: 'The Screaming Skull',
+    year: 1958,
     category: 'Horror',
-    archiveId: 'the-haunted-curiosity-shop-1901-directed-by-walter-r.-booth',
+    runtimeSeconds: 3772,
+    archiveId: 'TheScreamingSkull_105',
   },
   {
-    title: 'The Merry Frolics of Satan',
-    year: 1906,
-    category: 'Horror',
-    archiveId: 'silent-les-quatre-cents-farces-du-diable-aka-the-merry-frolics-of-satan',
-  },
-  {
-    title: 'The Haunted House',
-    year: 1908,
-    category: 'Horror',
-    archiveId: 'TheHauntedHouse1908',
-  },
-  {
-    title: 'The Great Train Robbery',
-    year: 1903,
+    title: 'Captain Calamity',
+    year: 1936,
     category: 'Action',
-    archiveId: 'TheGreatTrainRobbery1903',
+    runtimeSeconds: 3637,
+    archiveId: 'captain_calamity_1936',
   },
   {
-    title: 'The Story of the Kelly Gang',
-    year: 1906,
-    category: 'Action',
-    archiveId: 'silent-the-story-of-the-kelly-gang',
-  },
-  {
-    title: 'The Enchanted Drawing',
-    year: 1900,
+    title: "Girl o' My Dreams",
+    year: 1934,
     category: 'Funny',
-    archiveId: 'the-enchanted-drawing-1900-directed-by-j.-stuart-blackton',
-  },
-  {
-    title: 'That Fatal Sneeze',
-    year: 1907,
-    category: 'Funny',
-    archiveId: 'silent-that-fatal-sneeze',
-  },
-  {
-    title: 'Humorous Phases of Funny Faces',
-    year: 1906,
-    category: 'Cartoon',
-    archiveId: 'HumorousPhasesOfFunnyFaces_201509',
-  },
-  {
-    title: 'Fantasmagorie',
-    year: 1908,
-    category: 'Cartoon',
-    archiveId: 'fantasmagorie_1908',
+    runtimeSeconds: 3771,
+    archiveId: 'girl_o_my_dreams',
   },
 ];
 
-const englishTitles = {
-  'LeCake-walkInfernal': 'The Infernal Cakewalk',
-  LaLgendeDuFantome: 'The Legend of the Ghost',
-  NawiedzonyDom1908ReSegundoDeChomon: 'The Haunted House',
-  SatanSamuse: 'Satan Has Fun',
-};
-
 const pageSize = 12;
+const minimumRuntime = 55 * 60;
+const maximumRuntime = 85 * 60;
+
+function parseRuntime(value) {
+  if (typeof value !== 'string') {
+    return null;
+  }
+
+  const time = value.trim().match(/^(\d+):(\d{2})(?::(\d{2}))?$/);
+  if (time) {
+    const first = Number(time[1]);
+    const minutesOrSeconds = Number(time[2]);
+    const seconds = time[3] ? Number(time[3]) : minutesOrSeconds;
+    if (seconds >= 60 || (time[3] && minutesOrSeconds >= 60)) {
+      return null;
+    }
+
+    return time[3]
+      ? first * 3600 + minutesOrSeconds * 60 + seconds
+      : first * 60 + seconds;
+  }
+
+  const minutes = value.trim().match(
+    /^(\d+)\s*min(?:ute)?s?(?:\s+(\d+)\s*sec(?:ond)?s?)?\.?$/i,
+  );
+  return minutes
+    ? Number(minutes[1]) * 60 + Number(minutes[2] || 0)
+    : null;
+}
+
+function formatRuntime(seconds) {
+  if (seconds < 60) {
+    return `${Math.round(seconds)} sec`;
+  }
+
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  if (hours) {
+    return `${hours} hr ${minutes} min`;
+  }
+
+  const remainingSeconds = Math.floor(seconds % 60);
+  return remainingSeconds
+    ? `${minutes} min ${remainingSeconds} sec`
+    : `${minutes} min`;
+}
 
 export default function Categories() {
   const [activeCategory, setActiveCategory] = useState(null);
@@ -102,7 +108,7 @@ export default function Categories() {
     const url = new URL('https://archive.org/advancedsearch.php');
     url.searchParams.set(
       'q',
-      `mediatype:movies AND year:[1900 TO 1909] AND subject:${selectedCategory.subject}`,
+      `collection:feature_films AND mediatype:movies AND subject:${selectedCategory.subject} AND runtime:[${minimumRuntime} TO ${maximumRuntime}]`,
     );
     url.searchParams.set('rows', String(pageSize));
     url.searchParams.set('page', String(page));
@@ -110,6 +116,7 @@ export default function Categories() {
     url.searchParams.append('fl[]', 'identifier');
     url.searchParams.append('fl[]', 'title');
     url.searchParams.append('fl[]', 'year');
+    url.searchParams.append('fl[]', 'runtime');
     url.searchParams.append('sort[]', 'year asc');
 
     try {
@@ -136,31 +143,41 @@ export default function Categories() {
       const newMovies = documents
         .filter((movie) => {
           const year = Number(movie.year);
-          const title = englishTitles[movie.identifier] || movie.title;
-
-          if (!movie.identifier || !title || !Number.isInteger(year) || year < 1900 || year > 1909) {
+          const runtimeSeconds = parseRuntime(movie.runtime);
+          if (!movie.identifier || !movie.title || (movie.year && !Number.isInteger(year))) {
             return false;
           }
 
-          if (category === 'Horror') {
-            const isHorror = /horror|haunted|ghost|devil|satan|monster|phantom|doll|infernal/i
-              .test(title);
-            const isCompilation = /cartoon|compilation|collection|19\d{2}\s*[-–]\s*19\d{2}/i
-              .test(title);
-            return isHorror && !isCompilation;
-          }
-
-          return true;
+          return runtimeSeconds !== null
+            && runtimeSeconds >= minimumRuntime
+            && runtimeSeconds <= maximumRuntime
+            && !/trailer|double feature|triple feature|compilation|assorted|shorts/i.test(movie.title);
         })
-        .map((movie) => ({
-          title: englishTitles[movie.identifier] || movie.title,
-          year: Number(movie.year),
-          category,
-          archiveId: movie.identifier,
-        }));
+        .map((movie) => {
+          const year = Number(movie.year);
+          return {
+            title: movie.title,
+            year: Number.isInteger(year) && year > 0 ? year : null,
+            runtimeSeconds: parseRuntime(movie.runtime),
+            category,
+            archiveId: movie.identifier,
+          };
+        });
 
-      const currentIds = currentMovies.map((movie) => movie.archiveId);
-      const moviesToAdd = newMovies.filter((movie) => !currentIds.includes(movie.archiveId));
+      const currentIds = new Set(currentMovies.map((movie) => movie.archiveId));
+      const currentTitles = new Set(
+        currentMovies.map((movie) => movie.title.replace(/\s*\(\d{4}\)\s*$/, '').trim().toLowerCase()),
+      );
+      const moviesToAdd = newMovies.filter((movie) => {
+        const normalizedTitle = movie.title.replace(/\s*\(\d{4}\)\s*$/, '').trim().toLowerCase();
+        if (currentIds.has(movie.archiveId) || currentTitles.has(normalizedTitle)) {
+          return false;
+        }
+
+        currentIds.add(movie.archiveId);
+        currentTitles.add(normalizedTitle);
+        return true;
+      });
       const nextPageToLoad = page + 1;
 
       setMovies([...currentMovies, ...moviesToAdd]);
@@ -189,6 +206,16 @@ export default function Categories() {
 
     if (!category || category === activeCategory) {
       setActiveCategory(null);
+      setMovies([]);
+      setNextPage(1);
+      setHasMore(false);
+      setIsLoading(false);
+      setHasError(false);
+      return;
+    }
+
+    if (category === 'Cartoon') {
+      setActiveCategory(category);
       setMovies([]);
       setNextPage(1);
       setHasMore(false);
@@ -238,33 +265,40 @@ export default function Categories() {
 
   return (
     <>
-      <div className={`category-container${activeCategory ? ' category-container-active' : ''}`}>
-        <button
-          className={`style-btn${activeCategory === null ? ' selected' : ''}`}
-          type="button"
-          aria-pressed={activeCategory === null}
-          onClick={() => selectCategory(null)}
-        >
-          All
-        </button>
-        {categories.map((category) => (
+      <div className={activeCategory === 'Cartoon' ? 'cartoon-category-view' : ''}>
+        <div className={`category-container${activeCategory ? ' category-container-active' : ''}`}>
           <button
-            className={`style-btn${activeCategory === category.name ? ' selected' : ''}`}
+            className={`style-btn${activeCategory === null ? ' selected' : ''}`}
             type="button"
-            aria-pressed={activeCategory === category.name}
-            key={category.name}
-            onClick={() => selectCategory(category.name)}
+            aria-pressed={activeCategory === null}
+            onClick={() => selectCategory(null)}
           >
-            {category.name}
+            All
           </button>
-        ))}
-      </div>
-      {activeCategory && (
+          {categories.map((category) => (
+            <button
+              className={`style-btn${activeCategory === category.name ? ' selected' : ''}`}
+              type="button"
+              aria-pressed={activeCategory === category.name}
+              key={category.name}
+              onClick={() => selectCategory(category.name)}
+            >
+              {category.name}
+            </button>
+          ))}
+          <CartoonCategoryButton
+            selected={activeCategory === 'Cartoon'}
+            onClick={() => selectCategory('Cartoon')}
+          />
+        </div>
+        {activeCategory === 'Cartoon' ? (
+          <CartoonCategory />
+        ) : activeCategory ? (
         <section className="movie-results" aria-live="polite">
           <h2>{activeCategory} Movies</h2>
           <p className="movie-results-note">
-            Silent film classics from 1900 to 1909, embedded from the Internet Archive.
-            Check each archive page for its licensing details.
+            Feature films around one hour long from the Internet Archive.
+            {' '}Check each archive page for its licensing details.
           </p>
           <div className="movie-grid">
             {movies.map((movie) => (
@@ -272,7 +306,12 @@ export default function Categories() {
                 <VideoPlayer movie={movie} />
                 <div className="movie-info">
                   <h3>{movie.title}</h3>
-                  <p>{movie.year} · Silent film</p>
+                  <p>
+                    {movie.year ? `${movie.year} · ` : ''}
+                    {formatRuntime(movie.runtimeSeconds)}
+                    {' · '}
+                    Feature film
+                  </p>
                   <a
                     href={`https://archive.org/details/${movie.archiveId}`}
                     target="_blank"
@@ -311,7 +350,8 @@ export default function Categories() {
             <p className="movie-load-message">You have reached the end of this category.</p>
           )}
         </section>
-      )}
+        ) : null}
+      </div>
     </>
   );
 }

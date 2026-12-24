@@ -1,0 +1,112 @@
+html:has(.cartoon-category-view) {
+  background-color: #fff275; /* Knalliges Pastell-Gelb */
+}
+
+body:has(.cartoon-category-view) {
+  margin: 0;
+  background-color: #fff275;
+  background-image: 
+    linear-gradient(45deg, #ffd000 25%, transparent 25%), 
+    linear-gradient(-45deg, #ffd000 25%, transparent 25%), 
+    linear-gradient(45deg, transparent 75%, #ffd000 75%), 
+    linear-gradient(-45deg, transparent 75%, #ffd000 75%);
+  background-size: 40px 40px;
+  background-position: 0 0, 0 20px, 20px -20px, -20px 0px;
+}
+
+main:has(.cartoon-category-view) .Sidebar-container-btn {
+  display: none;
+}
+
+main:has(.cartoon-category-view) .logo {
+  display: none;
+}
+
+
+.cartoon-category-view .category-container .style-btn {
+  background: #d62828;
+  border: none;
+  color: yellow;
+}
+
+.cartoon-category-view .movie-card {
+  overflow: hidden;
+  border: 4px solid #a52a24;
+  border-radius: 8px;
+  background: #fff2b2;
+  box-shadow: 5px 5px 0 #68431f;
+}
+
+.cartoon-category-view .custom-video-player {
+  padding: 8px;
+  background: #342117;
+  color: #fff2b2;
+}
+
+.cartoon-category-view .custom-video-screen-container {
+  overflow: hidden;
+  border: 4px solid #d6a83e;
+  border-radius: 5px;
+}
+
+.cartoon-category-view .custom-video-screen {
+  background: #17120e;
+}
+
+.cartoon-category-view .custom-video-loading {
+  background: #17120e;
+  color: #fff2b2;
+}
+
+.cartoon-category-view .custom-video-controls {
+  flex-wrap: wrap;
+  background: #342117;
+}
+
+.cartoon-category-view .custom-video-controls button,
+.cartoon-category-view .custom-video-retry {
+  border: 2px solid #e4bd58;
+  border-radius: 4px;
+  background: #a52a24;
+  color: #fff2b2;
+  font-weight: bold;
+}
+
+.cartoon-category-view .custom-video-controls button:hover,
+.cartoon-category-view .custom-video-retry:hover {
+  background: #7f1f1b;
+}
+
+.cartoon-category-view .custom-video-progress,
+.cartoon-category-view .custom-video-volume {
+  accent-color: #e4bd58;
+}
+
+.cartoon-category-view .movie-info {
+  background: #fff2b2;
+  color: #342117;
+}
+
+.cartoon-category-view .movie-info h3 {
+  color: #a52a24;
+  font-family: Georgia, serif;
+}
+
+.cartoon-category-view .movie-info a {
+  color: #8f211c;
+  font-weight: bold;
+}
+
+.retro-text {
+  text-align: center;
+  font-size: 300%;
+  color: red;
+  font-family: "Cinzel Decorative", serif;
+}
+
+
+
+
+
+
+
