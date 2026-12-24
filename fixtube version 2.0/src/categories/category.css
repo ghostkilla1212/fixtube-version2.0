@@ -19,7 +19,9 @@
 }
 
 main:has(.movie-results) .gallery-slider,
-main:has(.movie-results) .searchbar-container {
+main:has(.movie-results) .searchbar-container,
+main:has(.cartoon-category-page) .gallery-slider,
+main:has(.cartoon-category-page) .searchbar-container {
   display: none;
 }
 
