@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import './category.css';
 import './video-cards.css';
+import VideoPlayer from './video-player.jsx';
 import '../mobile/category.mobile.css';
 import '../mobile/video-cards.mobile.css';
 
@@ -268,13 +269,7 @@ export default function Categories() {
           <div className="movie-grid">
             {movies.map((movie) => (
               <article className="movie-card" key={movie.archiveId}>
-                <iframe
-                  className="movie-player"
-                  src={`https://archive.org/embed/${movie.archiveId}`}
-                  title={`Internet Archive video player: ${movie.title} (${movie.year})`}
-                  loading="lazy"
-                  allowFullScreen
-                />
+                <VideoPlayer movie={movie} />
                 <div className="movie-info">
                   <h3>{movie.title}</h3>
                   <p>{movie.year} · Silent film</p>
