@@ -1,6 +1,12 @@
-import React from 'react';
+import React, { useState } from 'react';
+import SearchResults from './SearchResults.jsx';
+
 
 export default function SearchBar() {
+  const [results, setResults] = useState([]);
+  const [searched, setSearched] = useState(false);
+   
+
   return (
  <form>
        <div className="searchbar-container">
