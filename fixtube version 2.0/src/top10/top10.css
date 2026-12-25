@@ -1,0 +1,14 @@
+.top10-section {
+  width: 90%;
+  margin-top: 900px;
+  color: white;
+  text-align: center;
+}
+
+
+
+@media (max-width: 600px) {
+  .top10-section {
+    width: 94%;
+  }
+}
