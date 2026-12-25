@@ -54,7 +54,7 @@ main:has(.cartoon-category-view) .logo {
 }
 
 .cartoon-category-view .custom-video-loading {
-  background: #17120e;
+  background: rgba(23, 18, 14, 0.65);
   color: #fff2b2;
 }
 

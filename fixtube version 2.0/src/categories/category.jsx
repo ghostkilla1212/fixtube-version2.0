@@ -5,6 +5,7 @@ import VideoPlayer from './video-player.jsx';
 import '../mobile/category.mobile.css';
 import '../mobile/video-cards.mobile.css';
 import CartoonCategory, { CartoonCategoryButton } from './cartoon/CartoonCategory.jsx';
+import Top10 from '../top10/top10.jsx';
 
 const categories = [
   { name: 'Horror', subject: 'horror' },
@@ -60,15 +61,139 @@ function formatRuntime(seconds) {
     : `${minutes} min`;
 }
 
+async function fetchCategoryMovies(category, page, signal, rows = pageSize, sortByDownloads = false) {
+  const selectedCategory = categories.find((item) => item.name === category);
+  if (!selectedCategory) {
+    throw new Error(`Unknown movie category: ${category}`);
+  }
+
+  const url = new URL('https://archive.org/advancedsearch.php');
+  url.searchParams.set(
+    'q',
+    `collection:feature_films AND mediatype:movies AND subject:${selectedCategory.subject} AND runtime:[${minimumRuntime} TO ${maximumRuntime}]`,
+  );
+  url.searchParams.set('rows', String(rows));
+  url.searchParams.set('page', String(page));
+  url.searchParams.set('output', 'json');
+  ['identifier', 'title', 'year', 'runtime', 'downloads'].forEach((field) => {
+    url.searchParams.append('fl[]', field);
+  });
+  url.searchParams.append('sort[]', sortByDownloads ? 'downloads desc' : 'year asc');
+
+  const response = await fetch(url, { signal });
+  if (!response.ok) {
+    throw new Error('The Internet Archive search failed.');
+  }
+
+  const data = await response.json();
+  const archiveResponse = data?.response;
+  if (
+    !Array.isArray(archiveResponse?.docs)
+    || !Number.isFinite(Number(archiveResponse.numFound))
+    || !Number.isFinite(Number(archiveResponse.start))
+  ) {
+    throw new Error('The Internet Archive returned invalid data.');
+  }
+
+  const movies = archiveResponse.docs
+    .filter((movie) => {
+      const year = Number(movie.year);
+      const runtimeSeconds = parseRuntime(movie.runtime);
+      if (!movie.identifier || !movie.title || (movie.year && !Number.isInteger(year))) {
+        return false;
+      }
+
+      return runtimeSeconds !== null
+        && runtimeSeconds >= minimumRuntime
+        && runtimeSeconds <= maximumRuntime
+        && !/trailer|double feature|triple feature|compilation|assorted|shorts/i.test(movie.title);
+    })
+    .map((movie) => {
+      const year = Number(movie.year);
+      return {
+        title: movie.title,
+        year: Number.isInteger(year) && year > 0 ? year : null,
+        runtimeSeconds: parseRuntime(movie.runtime),
+        category,
+        archiveId: movie.identifier,
+        downloads: Number.isFinite(Number(movie.downloads)) ? Number(movie.downloads) : 0,
+      };
+    });
+
+  return {
+    movies,
+    documentCount: archiveResponse.docs.length,
+    start: Number(archiveResponse.start),
+    numFound: Number(archiveResponse.numFound),
+  };
+}
+
 export default function Categories() {
   const [activeCategory, setActiveCategory] = useState(null);
   const [movies, setMovies] = useState([]);
+  const [featuredMovies, setFeaturedMovies] = useState([]);
   const [nextPage, setNextPage] = useState(1);
   const [hasMore, setHasMore] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [hasError, setHasError] = useState(false);
+  const featuredRequestController = useRef(null);
   const requestController = useRef(null);
   const loadMoreButton = useRef(null);
+
+  async function loadFeaturedMovies() {
+    if (featuredRequestController.current) {
+      featuredRequestController.current.abort();
+    }
+
+    const controller = new AbortController();
+    featuredRequestController.current = controller;
+
+    try {
+      const results = await Promise.allSettled(
+        categories.map((category) => (
+          fetchCategoryMovies(category.name, 1, controller.signal, 4, true)
+        )),
+      );
+      if (controller.signal.aborted) {
+        return;
+      }
+
+      const successfulResults = results.filter((result) => result.status === 'fulfilled');
+      results.forEach((result, index) => {
+        if (result.status === 'rejected') {
+          console.error(`Could not load ${categories[index].name} featured movies.`, result.reason);
+        }
+      });
+      const seenMovieIds = new Set();
+      const moviesFound = successfulResults
+        .flatMap((result) => result.value.movies)
+        .sort((first, second) => second.downloads - first.downloads)
+        .filter((movie) => {
+          if (seenMovieIds.has(movie.archiveId)) {
+            return false;
+          }
+
+          seenMovieIds.add(movie.archiveId);
+          return true;
+        })
+        .slice(0, 4);
+
+      setFeaturedMovies(moviesFound);
+    } finally {
+      if (featuredRequestController.current === controller) {
+        featuredRequestController.current = null;
+      }
+    }
+  }
+
+  useEffect(() => {
+    loadFeaturedMovies();
+    return () => {
+      if (featuredRequestController.current) {
+        featuredRequestController.current.abort();
+      }
+    };
+  }, []);
 
   async function loadMovies(category, page, currentMovies) {
     if (requestController.current) {
@@ -80,71 +205,13 @@ export default function Categories() {
     setIsLoading(true);
     setHasError(false);
 
-    const selectedCategory = categories.find((item) => item.name === category);
-    if (!selectedCategory) {
-      setIsLoading(false);
-      setHasError(true);
-      return;
-    }
-
-    const url = new URL('https://archive.org/advancedsearch.php');
-    url.searchParams.set(
-      'q',
-      `collection:feature_films AND mediatype:movies AND subject:${selectedCategory.subject} AND runtime:[${minimumRuntime} TO ${maximumRuntime}]`,
-    );
-    url.searchParams.set('rows', String(pageSize));
-    url.searchParams.set('page', String(page));
-    url.searchParams.set('output', 'json');
-    url.searchParams.append('fl[]', 'identifier');
-    url.searchParams.append('fl[]', 'title');
-    url.searchParams.append('fl[]', 'year');
-    url.searchParams.append('fl[]', 'runtime');
-    url.searchParams.append('sort[]', 'year asc');
-
     try {
-      const response = await fetch(url, { signal: controller.signal });
-      if (!response.ok) {
-        throw new Error('The Internet Archive search failed.');
-      }
-
-      const data = await response.json();
+      const result = await fetchCategoryMovies(category, page, controller.signal);
       if (controller.signal.aborted) {
         return;
       }
 
-      const archiveResponse = data?.response;
-      if (
-        !Array.isArray(archiveResponse?.docs)
-        || !Number.isFinite(Number(archiveResponse.numFound))
-        || !Number.isFinite(Number(archiveResponse.start))
-      ) {
-        throw new Error('The Internet Archive returned invalid data.');
-      }
-
-      const documents = archiveResponse.docs;
-      const newMovies = documents
-        .filter((movie) => {
-          const year = Number(movie.year);
-          const runtimeSeconds = parseRuntime(movie.runtime);
-          if (!movie.identifier || !movie.title || (movie.year && !Number.isInteger(year))) {
-            return false;
-          }
-
-          return runtimeSeconds !== null
-            && runtimeSeconds >= minimumRuntime
-            && runtimeSeconds <= maximumRuntime
-            && !/trailer|double feature|triple feature|compilation|assorted|shorts/i.test(movie.title);
-        })
-        .map((movie) => {
-          const year = Number(movie.year);
-          return {
-            title: movie.title,
-            year: Number.isInteger(year) && year > 0 ? year : null,
-            runtimeSeconds: parseRuntime(movie.runtime),
-            category,
-            archiveId: movie.identifier,
-          };
-        });
+      const { movies: newMovies, documentCount, start, numFound } = result;
 
       const currentIds = new Set(currentMovies.map((movie) => movie.archiveId));
       const currentTitles = new Set(
@@ -165,8 +232,8 @@ export default function Categories() {
       setMovies([...currentMovies, ...moviesToAdd]);
       setNextPage(nextPageToLoad);
       setHasMore(
-        documents.length > 0
-        && Number(archiveResponse.start) + documents.length < Number(archiveResponse.numFound),
+        documentCount > 0
+        && start + documentCount < numFound,
       );
     } catch (error) {
       if (error?.name !== 'AbortError') {
@@ -272,6 +339,11 @@ export default function Categories() {
             onClick={() => selectCategory('Cartoon')}
           />
         </div>
+        {activeCategory === null && (
+          <Top10
+            movies={featuredMovies}
+          />
+        )}
         {activeCategory === 'Cartoon' ? (
           <CartoonCategory />
         ) : activeCategory ? (

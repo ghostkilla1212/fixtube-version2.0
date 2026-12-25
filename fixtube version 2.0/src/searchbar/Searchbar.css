@@ -1,6 +1,8 @@
 .searchbar-container {
-text-align: center;
-
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .searchbar-input {
@@ -20,7 +22,7 @@ background: radial-gradient(circle, rgba(0, 0, 0, 0.94) 57%, rgba(66, 65, 65, 1)
     background: none;
     border: none;
    border-radius: 12px;
-   right: 5%;
+   right: 20%;
    position: relative;
    cursor: pointer;
    color: white;
