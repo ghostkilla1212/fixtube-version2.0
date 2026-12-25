@@ -81,6 +81,12 @@ export default function Categories() {
     setHasError(false);
 
     const selectedCategory = categories.find((item) => item.name === category);
+    if (!selectedCategory) {
+      setIsLoading(false);
+      setHasError(true);
+      return;
+    }
+
     const url = new URL('https://archive.org/advancedsearch.php');
     url.searchParams.set(
       'q',
@@ -200,13 +206,12 @@ export default function Categories() {
       return;
     }
 
-    const categoryMovies = featuredMovies.filter((movie) => movie.category === category);
     setActiveCategory(category);
-    setMovies(categoryMovies);
+    setMovies([]);
     setNextPage(1);
     setHasMore(true);
     setHasError(false);
-    loadMovies(category, 1, categoryMovies);
+    loadMovies(category, 1, []);
   }
 
   function loadMoreMovies() {
@@ -251,17 +256,17 @@ export default function Categories() {
           >
             All
           </button>
-          {categories.map((category) => (
-            <button
-              className={`style-btn${activeCategory === category.name ? ' selected' : ''}`}
-              type="button"
-              aria-pressed={activeCategory === category.name}
-              key={category.name}
-              onClick={() => selectCategory(category.name)}
-            >
-              {category.name}
-            </button>
-          ))}
+          {activeCategory !== 'Cartoon' && categories.map((category) => (
+              <button
+                className={`style-btn${activeCategory === category.name ? ' selected' : ''}`}
+                type="button"
+                aria-pressed={activeCategory === category.name}
+                key={category.name}
+                onClick={() => selectCategory(category.name)}
+              >
+                {category.name}
+              </button>
+            ))}
           <CartoonCategoryButton
             selected={activeCategory === 'Cartoon'}
             onClick={() => selectCategory('Cartoon')}
