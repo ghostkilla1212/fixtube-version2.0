@@ -5,36 +5,11 @@ import VideoPlayer from './video-player.jsx';
 import '../mobile/category.mobile.css';
 import '../mobile/video-cards.mobile.css';
 import CartoonCategory, { CartoonCategoryButton } from './cartoon/CartoonCategory.jsx';
-import Top10 from '../top10/top10.jsx';
 
 const categories = [
   { name: 'Horror', subject: 'horror' },
   { name: 'Action', subject: 'action' },
   { name: 'Funny', subject: 'comedy' },
-];
-
-const featuredMovies = [
-  {
-    title: 'The Screaming Skull',
-    year: 1958,
-    category: 'Horror',
-    runtimeSeconds: 3772,
-    archiveId: 'TheScreamingSkull_105',
-  },
-  {
-    title: 'Captain Calamity',
-    year: 1936,
-    category: 'Action',
-    runtimeSeconds: 3637,
-    archiveId: 'captain_calamity_1936',
-  },
-  {
-    title: "Girl o' My Dreams",
-    year: 1934,
-    category: 'Funny',
-    runtimeSeconds: 3771,
-    archiveId: 'girl_o_my_dreams',
-  },
 ];
 
 const pageSize = 12;
@@ -292,7 +267,6 @@ export default function Categories() {
             onClick={() => selectCategory('Cartoon')}
           />
         </div>
-        <Top10 movies={featuredMovies} />
         {activeCategory === 'Cartoon' ? (
           <CartoonCategory />
         ) : activeCategory ? (

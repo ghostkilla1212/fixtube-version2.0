@@ -3,8 +3,6 @@ import React, { useState } from 'react';
 
 
 export default function SearchBar() {
-  
-
   return (
  <form>
        <div className="searchbar-container">
