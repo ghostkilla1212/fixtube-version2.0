@@ -1,9 +1,12 @@
+import { useEffect, useState } from 'react';
 import VideoPlayer from '../categories/video-player.jsx';
 import './top10.css';
 import '../mobile/top10.mobile.css';
 
 export default function Top10({ movies }) {
   const topMovies = movies.slice(0, 4);
+  
+
 
   return (
     <section className="top10-section">
