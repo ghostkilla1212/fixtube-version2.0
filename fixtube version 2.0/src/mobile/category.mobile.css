@@ -26,17 +26,18 @@
 @media screen and (min-width: 769px) and (max-width: 1200px) {
 
   .category-container {
-    position: absolute;
-    top: 88%;
-    left: 50%;
-    transform: translateX(-50%);
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
 
     display: flex;
     justify-content: center;
     align-items: center;
 
-    gap: 35px;
     width: 90%;
+    margin: 110px auto 0;
+    gap: 35px;
   }
 
   .style-btn {
@@ -51,7 +52,6 @@
 
 @media screen and (max-width: 900px) and (orientation: landscape) {
 
-  .category-container,
   .gallery-slider {
     display: none !important;
   }

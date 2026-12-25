@@ -34,7 +34,7 @@ animation: menu-open 300ms ease-out;
 
 .Sidebar-container-btn img {
     width: 5%;
-      position: absolute;
+      position: fixed;
     top: 1px;
     right: 10px;
 }

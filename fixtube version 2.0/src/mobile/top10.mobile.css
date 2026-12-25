@@ -1,0 +1,30 @@
+@media (max-width: 768px) {
+  .top10-section {
+    width: 94%;
+    margin: 0 auto;
+    padding-top: 200%;
+  }
+
+  .top10-text {
+    font-size: 125%;
+    text-align: center;
+  }
+
+  .top10-section .movie-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .top10-number {
+    font-size: clamp(4rem, 20vw, 7rem);
+    margin-left: 3%;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .top10-section {
+    width: 94%;
+    margin: 0 auto;
+    padding-top: 24px;
+  }
+}

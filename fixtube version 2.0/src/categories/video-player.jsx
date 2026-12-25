@@ -140,6 +140,7 @@ export default function VideoPlayer({ movie }) {
         <video
           className="custom-video-screen"
           src={videoUrl || undefined}
+          poster={`https://archive.org/services/img/${encodeURIComponent(movie.archiveId)}`}
           ref={videoRef}
           preload="metadata"
           playsInline
