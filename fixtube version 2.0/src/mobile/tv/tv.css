@@ -1,11 +1,11 @@
 @media (min-width: 768px) and (max-width: 1024px) {
-  body {
+  html.tv-device body {
     zoom: 0.54;
   }
 }
 
 @media (min-width: 768px) and (max-width: 1366px) and (orientation: landscape) {
-  .category-container {
+  html.tv-device .category-container {
     position: relative;
     top: auto;
     left: auto;
@@ -16,74 +16,68 @@
     flex-wrap: wrap;
   }
 
-  .category-container.category-container-active {
+  html.tv-device .category-container.category-container-active {
     margin: 16px auto;
     padding: 12px;
   }
 
-  .style-btn {
+  html.tv-device .style-btn {
     min-height: 80px;
     padding: 10px 90px;
   }
 
- 
-
-  .movie-grid {
+  html.tv-device .movie-grid {
     max-width: 200%;
     gap: 20px;
   }
 
-  .custom-video-screen {
+  html.tv-device .custom-video-screen {
     height: clamp(180px, 30vw, 320px);
   }
 
-  .custom-video-controls {
+  html.tv-device .custom-video-controls {
     flex-wrap: wrap;
   }
 
-  .custom-video-progress {
+  html.tv-device .custom-video-progress {
     min-width: 100px;
   }
 }
 
+html.tv-device .top10-section {
+  width: min(94%, 1600px);
+  max-width: 1600px;
+  margin: 0 auto;
+  padding-top: 24px;
+}
 
-
-  .top10-section {
-    width: min(94%, 1600px);
-    max-width: 1600px;
-    margin: 0 auto;
-    padding-top: 24px;
-  }
-
- .searchbar-container input {
+html.tv-device .searchbar-container input {
   max-width: 200%;
   padding: 2%;
- }
+}
 
-
- .popup-content h1  {
+html.tv-device .popup-content h1 {
   padding-top: 15%;
   font-size: 300%;
- }
+}
 
-
- .searchbar-container button {
+html.tv-device .searchbar-container button {
   left: 94%;
   position: absolute;
   top: 35%;
- }
+}
 
-  .top10-text {
-    font-size: clamp(2rem, 3vw, 3rem);
-  }
+html.tv-device .top10-text {
+  font-size: clamp(2rem, 3vw, 3rem);
+}
 
-  .movie-grid,
-  .top10-section .movie-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
-  }
+html.tv-device .movie-grid,
+html.tv-device .top10-section .movie-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
 
-  .custom-video-screen {
-    height: clamp(260px, 22vw, 400px);
-  }
+html.tv-device .custom-video-screen {
+  height: clamp(260px, 22vw, 400px);
+}
 
