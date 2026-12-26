@@ -14,6 +14,7 @@ import Topbutton from './top button/top button.jsx';
 import Slider from './image slider/image slider.jsx'
 import Categories from './categories/category.jsx';
 import menuIcon from './assets/logo/icon ordner/menu icon.png';
+import './mobile/tv/tv.css';
 
  
 export default function App() {

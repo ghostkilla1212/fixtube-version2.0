@@ -45,10 +45,5 @@
   }
 }
 
-/* Greift gezielt bei TV-Browsern (960px) und Tablets im Querformat */
-@media (min-width: 768px) and (max-width: 1024px) {
-  body {
-    zoom: 0.75; /* Verkleinert alles auf 75 %, sodass das Desktop-Layout perfekt passt */
-  }
-}
+
 
