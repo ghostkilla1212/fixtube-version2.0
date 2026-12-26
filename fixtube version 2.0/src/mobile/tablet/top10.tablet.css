@@ -9,6 +9,6 @@
 @media (orientation: landscape) and (min-width: 769px) and (max-width: 1366px) {
   .top10-section {
     max-width: 200%;
-   padding-top: 20%;
+   padding-top: 50%;
   }
 }
