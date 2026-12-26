@@ -6,8 +6,6 @@ import '../mobile/category.mobile.css';
 import '../mobile/video-cards.mobile.css';
 import '../mobile/tablet/category.tablet.css';
 import '../mobile/tablet/video-cards.tablet.css';
-import '../mobile/tv/category.tv.css';
-import '../mobile/tv/video-cards.tv.css';
 import CartoonCategory, { CartoonCategoryButton } from './cartoon/CartoonCategory.jsx';
 import Top10 from '../top10/top10.jsx';
 
