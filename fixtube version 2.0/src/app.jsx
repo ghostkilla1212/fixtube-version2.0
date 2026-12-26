@@ -16,7 +16,16 @@ import Categories from './categories/category.jsx';
 import menuIcon from './assets/logo/icon ordner/menu icon.png';
 import './mobile/tv/tv.css';
 
- 
+const TV_BROWSER_PATTERN = /smart[- ]?tv|tizen|webos|web0s|hbbtv|netcast|viera|bravia|google ?tv|android ?tv|aft[a-z0-9]+|roku|apple ?tv/i;
+
+if (typeof document !== 'undefined' && typeof navigator !== 'undefined') {
+  if (TV_BROWSER_PATTERN.test(navigator.userAgent)) {
+    document.documentElement.classList.add('tv-device');
+  } else {
+    document.documentElement.classList.remove('tv-device');
+  }
+}
+
 export default function App() {
 const [isOpen, setIsOpen] = useState(false);
   return (
