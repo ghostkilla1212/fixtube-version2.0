@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import VideoPlayer from '../categories/video-player.jsx';
 import './top10.css';
 import '../mobile/top10.mobile.css';
+import '../mobile/tablet/top10.tablet.css';
 
 export default function Top10({ movies = [] }) {
   const [startIndex, setStartIndex] = useState(0);

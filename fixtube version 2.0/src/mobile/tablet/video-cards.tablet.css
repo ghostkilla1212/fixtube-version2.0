@@ -1,0 +1,24 @@
+@media (min-width: 769px) and (max-width: 900px) {
+  .movie-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (orientation: landscape) and (min-width: 769px) and (max-width: 1366px) {
+  .movie-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .custom-video-screen {
+    height: clamp(180px, 30vw, 320px);
+  }
+
+  .custom-video-controls {
+    flex-wrap: wrap;
+  }
+
+  .custom-video-progress {
+    min-width: 100px;
+  }
+}

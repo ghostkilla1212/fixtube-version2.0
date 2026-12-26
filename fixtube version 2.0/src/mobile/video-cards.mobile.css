@@ -1,9 +1,3 @@
-@media (max-width: 900px) {
-  .movie-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
 @media (max-width: 600px) {
   .movie-results {
     width: 94%;

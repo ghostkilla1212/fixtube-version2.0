@@ -4,6 +4,7 @@ import './searchbar/Searchbar.css';
 import './sidebar/sideBar.css';
 import './login/login.css';
 import './mobile/mobile.css'
+import './mobile/tablet/tablet.css'
 import './top button/top button.css'
 import SearchBar from './searchbar/SearchBar.jsx';
 import SideBar from './sidebar/sidebar.jsx';

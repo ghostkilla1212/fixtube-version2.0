@@ -1,0 +1,215 @@
+@media (min-width: 769px) and (max-width: 1024px) {
+  body {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  .logo {
+    width: 160px;
+    top: 5px;
+  }
+
+  .login-container .login-container {
+    margin-left: 50%;
+  }
+
+  .login-container input {
+    padding: 2%;
+    margin-bottom: 12px;
+  }
+
+  .login-container button {
+    padding: 10px;
+  }
+
+  .profile-container img {
+    width: 75px;
+  }
+
+  .searchbar-container {
+    padding: 10px;
+  }
+
+  .searchbar-input {
+    width: 350px;
+    padding: 15px;
+  }
+
+  .searchbar-button {
+    right: 9%;
+  }
+
+  .Sidebar-container {
+    width: 40%;
+    height: 55%;
+    top: 10%;
+    margin-left: 35%;
+  }
+
+  .Sidebar-container-btn img {
+    width: 10%;
+    top: 13px;
+    right: 10px;
+  }
+
+  .Sidebar-container li a {
+    display: flex;
+    flex-direction: column;
+  }
+
+ .gallery-slider {
+  display: none;
+ }
+
+  .popup-buttons {
+    width: 94%;
+    flex-direction: column;
+  }
+
+  .legal-notice-popup {
+    top: 12%;
+    right: 15%;
+    left: 15%;
+    width: auto;
+    height: auto;
+    max-height: 76%;
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 16px;
+  }
+
+  .legal-notice-logo {
+    position: relative;
+    bottom: auto;
+    min-height: 44px;
+  }
+
+  .legal-notice-logo img {
+    width: 36px;
+    margin-left: 0;
+  }
+
+  .legal-text {
+    font-size: 95%;
+    line-height: 1.5;
+  }
+}
+
+@media (orientation: landscape) and (max-width: 1024px) and (max-height: 600px) {
+  .main-popup {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 8px 16px;
+    overflow-y: auto;
+  }
+
+  .popup-header img {
+    width: auto;
+    max-width: 60%;
+    height: 18vh;
+    max-height: 90px;
+  }
+
+  .popup-content {
+    font-size: 14px;
+  }
+
+  .popup-content h1 {
+    margin: 5px 0;
+    font-size: 20px;
+  }
+
+  .popup-content p {
+    margin: 5px 0;
+    font-size: 14px;
+  }
+
+  .popup-buttons {
+    width: 100%;
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .google-button,
+  .continue-button {
+    padding: 8px 14px;
+    font-size: 16px;
+  }
+
+  .searchbar-container {
+    width: 70%;
+    margin: 8px auto;
+    padding: 8px;
+  }
+
+  .searchbar-input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .Sidebar-container {
+    width: 45%;
+    max-width: 300px;
+    height: auto;
+    max-height: 70vh;
+    top: 60px;
+    right: 10px;
+    margin-left: 0;
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+
+  .Sidebar-container-btn img {
+    width: 48px;
+    top: 8px;
+    right: 8px;
+  }
+
+  .legal-notice-popup {
+    top: 5%;
+    right: 12%;
+    left: 12%;
+    width: auto;
+    height: auto;
+    max-height: 84%;
+    overflow-y: auto;
+    padding: 10px;
+  }
+
+  .legal-notice-logo {
+    position: relative;
+    bottom: auto;
+    min-height: 36px;
+  }
+
+  .legal-notice-logo img {
+    width: 28px;
+    margin-left: 0;
+  }
+
+  .legal-heading {
+    margin: 6px 0;
+    font-size: 130%;
+  }
+
+  .legal-text {
+    padding: 4px 8px;
+    font-size: 80%;
+    line-height: 1.35;
+  }
+
+  .logo {
+    display: none;
+  }
+
+  .gallery-slider {
+    display: none;
+  }
+}
+
+@media (orientation: landscape) and (min-width: 769px) and (max-width: 1366px) {
+.gallery-slider {
+  display: none;
+}
+}
