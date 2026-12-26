@@ -3,9 +3,23 @@ import VideoPlayer from '../categories/video-player.jsx';
 import './top10.css';
 import '../mobile/top10.mobile.css';
 
-export default function Top10({ movies }) {
-  const topMovies = movies.slice(0, 4);
-  
+export default function Top10({ movies = [] }) {
+  const [startIndex, setStartIndex] = useState(0);
+  const visibleCount = Math.min(3, movies.length);
+  const topMovies = Array.from(
+    { length: visibleCount },
+    (_, index) => movies[(startIndex + index) % movies.length],
+  );
+
+  useEffect(() => {
+    if (!movies.length) return;
+
+    const timer = setInterval(() => {
+      setStartIndex((prev) => (prev + 1) % movies.length);
+    }, 10800000);
+
+    return () => clearInterval(timer);
+  }, [movies.length]);
 
 
   return (

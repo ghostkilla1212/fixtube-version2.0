@@ -151,7 +151,7 @@ export default function Categories() {
     try {
       const results = await Promise.allSettled(
         categories.map((category) => (
-          fetchCategoryMovies(category.name, 1, controller.signal, 4, true)
+          fetchCategoryMovies(category.name, 1, controller.signal, 10, true)
         )),
       );
       if (controller.signal.aborted) {
@@ -165,18 +165,24 @@ export default function Categories() {
         }
       });
       const seenMovieIds = new Set();
+      const seenTitles = new Set();
       const moviesFound = successfulResults
         .flatMap((result) => result.value.movies)
         .sort((first, second) => second.downloads - first.downloads)
         .filter((movie) => {
-          if (seenMovieIds.has(movie.archiveId)) {
+          const normalizedTitle = movie.title
+            .replace(/\s*\(\d{4}\)\s*$/, '')
+            .trim()
+            .toLowerCase();
+          if (seenMovieIds.has(movie.archiveId) || seenTitles.has(normalizedTitle)) {
             return false;
           }
 
           seenMovieIds.add(movie.archiveId);
+          seenTitles.add(normalizedTitle);
           return true;
         })
-        .slice(0, 4);
+        .slice(0, 10);
 
       setFeaturedMovies(moviesFound);
     } finally {
