@@ -19,7 +19,8 @@ import './mobile/tv/tv.css';
 const TV_BROWSER_PATTERN = /smart[- ]?tv|tizen|webos|web0s|hbbtv|netcast|viera|bravia|google ?tv|android ?tv|aft[a-z0-9]+|roku|apple ?tv/i;
 
 if (typeof document !== 'undefined' && typeof navigator !== 'undefined') {
-  if (TV_BROWSER_PATTERN.test(navigator.userAgent)) {
+  const tvModeRequested = typeof window !== 'undefined' && /[?&]tv=1(?:&|$)/.test(window.location.search);
+  if (TV_BROWSER_PATTERN.test(navigator.userAgent) || tvModeRequested) {
     document.documentElement.classList.add('tv-device');
   } else {
     document.documentElement.classList.remove('tv-device');
