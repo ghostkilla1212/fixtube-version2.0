@@ -15,7 +15,10 @@ import Slider from './image slider/image slider.jsx'
 import Categories from './categories/category.jsx';
 import menuIcon from './assets/logo/icon ordner/menu icon.png';
 
-
+ const isTV = /TV|SmartTV|BrowseHere|Tizen|Web0S|BRAVIA|AFT|HbbTV/i.test(navigator.userAgent);
+    if (isTV) {
+      document.documentElement.classList.add('tv-mode');
+    }
 export default function App() {
 const [isOpen, setIsOpen] = useState(false);
   return (
