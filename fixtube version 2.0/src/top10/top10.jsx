@@ -3,7 +3,6 @@ import VideoPlayer from '../categories/video-player.jsx';
 import './top10.css';
 import '../mobile/top10.mobile.css';
 import '../mobile/tablet/top10.tablet.css';
-import '../mobile/tv/top10.tv.css';
 
 export default function Top10({ movies = [] }) {
   const [startIndex, setStartIndex] = useState(0);
