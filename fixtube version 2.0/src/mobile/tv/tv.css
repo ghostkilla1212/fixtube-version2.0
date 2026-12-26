@@ -1,6 +1,6 @@
 @media (min-width: 768px) and (max-width: 1024px) {
   body {
-    zoom: 0.75;
+    zoom: 0.54;
   }
 }
 
@@ -11,8 +11,8 @@
     left: auto;
     transform: none;
     width: 94%;
-    margin: 88px auto 0;
-    gap: 12px;
+    margin: 200px auto 0;
+    gap: 24px;
     flex-wrap: wrap;
   }
 
@@ -22,24 +22,15 @@
   }
 
   .style-btn {
-    min-height: 44px;
-    padding: 8px 16px;
+    min-height: 80px;
+    padding: 10px 90px;
   }
 
-  .top10-section {
-    width: 94%;
-    max-width: 1600px;
-    margin: 0 auto;
-    padding-top: 24px;
-  }
+ 
 
   .movie-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-  }
-
-  .top10-section .movie-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 200%;
+    gap: 20px;
   }
 
   .custom-video-screen {
@@ -55,22 +46,7 @@
   }
 }
 
-@media (min-width: 1367px) {
-  .category-container {
-    position: relative;
-    top: auto;
-    left: auto;
-    transform: none;
-    width: 94%;
-    margin: 110px auto 0;
-    gap: 24px;
-    flex-wrap: wrap;
-  }
 
-  .category-container.category-container-active {
-    margin: 24px auto;
-    padding: 16px;
-  }
 
   .top10-section {
     width: min(94%, 1600px);
@@ -78,6 +54,24 @@
     margin: 0 auto;
     padding-top: 24px;
   }
+
+ .searchbar-container input {
+  max-width: 200%;
+  padding: 2%;
+ }
+
+
+ .popup-content h1  {
+  padding-top: 15%;
+  font-size: 300%;
+ }
+
+
+ .searchbar-container button {
+  left: 94%;
+  position: absolute;
+  top: 35%;
+ }
 
   .top10-text {
     font-size: clamp(2rem, 3vw, 3rem);
@@ -92,4 +86,4 @@
   .custom-video-screen {
     height: clamp(260px, 22vw, 400px);
   }
-}
+
