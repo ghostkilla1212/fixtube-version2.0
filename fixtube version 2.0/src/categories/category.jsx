@@ -4,6 +4,8 @@ import './video-cards.css';
 import VideoPlayer from './video-player.jsx';
 import '../mobile/category.mobile.css';
 import '../mobile/video-cards.mobile.css';
+import '../mobile/tablet/category.tablet.css';
+import '../mobile/tablet/video-cards.tablet.css';
 import CartoonCategory, { CartoonCategoryButton } from './cartoon/CartoonCategory.jsx';
 import Top10 from '../top10/top10.jsx';
 
