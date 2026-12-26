@@ -1,0 +1,32 @@
+@media (min-width: 768px) and (max-width: 1366px) {
+  .searchbar-container {
+    width: min(70%, 600px);
+    box-sizing: border-box;
+  }
+
+  .searchbar-input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (min-width: 1367px) {
+  .logo {
+    width: 160px;
+  }
+
+  .searchbar-container {
+    width: min(55%, 700px);
+    box-sizing: border-box;
+  }
+
+  .searchbar-input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .Sidebar-container {
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+}

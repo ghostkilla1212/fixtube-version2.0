@@ -1,0 +1,21 @@
+@media (min-width: 768px) and (max-width: 1366px) {
+  .top10-section {
+    width: 94%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding-top: 24px;
+  }
+}
+
+@media (min-width: 1367px) {
+  .top10-section {
+    width: min(94%, 1600px);
+    max-width: 1600px;
+    margin: 0 auto;
+    padding-top: 24px;
+  }
+
+  .top10-text {
+    font-size: clamp(2rem, 3vw, 3rem);
+  }
+}
