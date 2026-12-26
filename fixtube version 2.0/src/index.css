@@ -10,9 +10,27 @@ body {
 }
 
 
-
 ::selection {
   background-color: gray; /* Hintergrundfarbe der Markierung */
 }
+
+/* Automatische Anpassung für alle TV-User */
+html.tv-mode {
+  font-size: 11px;
+}
+
+html.tv-mode body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+/* Sichtbarer Rahmen für die TV-Fernbedienung */
+html.tv-mode a:focus,
+html.tv-mode button:focus,
+html.tv-mode input:focus {
+  outline: 3px solid #3b82f6 !important;
+  outline-offset: 2px;
+}
+
 
 
