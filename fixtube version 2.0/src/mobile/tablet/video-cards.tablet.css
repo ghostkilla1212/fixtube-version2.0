@@ -4,7 +4,7 @@
   }
 }
 
-@media (orientation: landscape) and (min-width: 769px) and (max-width: 1366px) {
+@media (orientation: landscape) and (min-width: 769px) and (max-width: 1920px) {
   .movie-grid {
     width: 100%;
     gap: 10px;
