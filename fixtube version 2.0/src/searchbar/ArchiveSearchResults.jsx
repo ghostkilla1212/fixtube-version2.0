@@ -14,7 +14,7 @@ async function searchInternetArchive(query, signal) {
     .map((term) => `title:${escapeSearchTerm(term)}*`)
     .join(' AND ');
   const url = new URL('https://archive.org/advancedsearch.php');
-  url.searchParams.set('q', `mediatype:movies AND ${titleQuery}`);
+  url.searchParams.set('q', `mediatype:movies AND year:[1900 TO 1999] AND ${titleQuery}`);
   url.searchParams.set('rows', '8');
   url.searchParams.set('page', '1');
   url.searchParams.set('output', 'json');
@@ -36,20 +36,24 @@ async function searchInternetArchive(query, signal) {
 
   const seenIds = new Set();
   return documents
+    .map((movie) => ({
+      ...movie,
+      parsedYear: Number.isInteger(Number(movie.year)) ? Number(movie.year) : null,
+    }))
     .filter((movie) => (
       typeof movie.identifier === 'string'
       && movie.identifier.length > 0
       && typeof movie.title === 'string'
       && movie.title.length > 0
+      && movie.parsedYear >= 1900
+      && movie.parsedYear <= 1999
       && !seenIds.has(movie.identifier)
       && seenIds.add(movie.identifier)
     ))
     .map((movie) => ({
       archiveId: movie.identifier,
       title: movie.title,
-      year: Number.isInteger(Number(movie.year)) && Number(movie.year) > 0
-        ? Number(movie.year)
-        : null,
+      year: movie.parsedYear,
     }));
 }
 
