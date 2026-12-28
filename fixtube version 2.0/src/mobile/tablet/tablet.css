@@ -152,7 +152,7 @@
   }
 }
 
-@media (orientation: landscape) and (min-width: 769px) and (max-width: 1920px) {
+@media (orientation: landscape) and (min-width: 769px) and (max-width: 1366px) {
 .gallery-slider {
   display: none;
 }
