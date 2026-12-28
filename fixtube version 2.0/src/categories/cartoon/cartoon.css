@@ -22,6 +22,9 @@ main:has(.cartoon-category-view) .logo {
   display: none;
 }
 
+main:has(.cartoon-category-view) .index-btn {
+  display: none;
+}
 
 .cartoon-category-view .category-container .style-btn {
   background: #d62828;
