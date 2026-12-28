@@ -1,6 +1,6 @@
 @media (max-width: 768px) {
   .top10-section {
-    width: 94%;
+    width: 100%;
     margin: 0 auto;
     padding-top: 200%;
   }
@@ -11,8 +11,23 @@
   }
 
   .top10-section .movie-grid {
-    grid-template-columns: minmax(0, 1fr);
+    display: flex;
+    overflow-x: auto;
     gap: 16px;
+    padding: 0 12px 16px; /* etwas Luft links/rechts und unten */
+    overscroll-behavior-x: contain;
+    scrollbar-width: none; /* Scrollbar in Firefox ausblenden */
+  }
+
+  /* Scrollbar in Chrome/Safari ausblenden */
+  .top10-section .movie-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Jede Karte im Grid (direktes Kind) */
+  .top10-section .movie-grid > * {
+    flex: 0 0 85%; /* zeigt die nächste Karte schon leicht am Rand */
+    scroll-snap-align: start;
   }
 
   .top10-number {
