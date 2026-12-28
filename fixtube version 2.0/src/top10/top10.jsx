@@ -24,8 +24,8 @@ export default function Top10({ movies = [] }) {
 
 
   return (
-    <section className="top10-section">
-      <h1 className='top10-text'>Most Viewed</h1>
+    <section  className="top10-section">
+      <h1 id='top10' className='top10-text'>Most Viewed</h1>
       <div className="movie-grid">
         {topMovies.map((movie, index) => {
           const number = index + 1;

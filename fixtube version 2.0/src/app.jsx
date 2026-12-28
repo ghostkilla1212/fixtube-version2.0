@@ -37,7 +37,18 @@ const [isOpen, setIsOpen] = useState(false);
        </button>
 
       <LegalNoticeMenu></LegalNoticeMenu>
+
+     <button className='index-btn'
+     onClick={() => {
+      document.getElementById('top10')?.scrollIntoView({behavior: 'smooth' });
+     }}
+     >
+
+      Top 10
+      </button>
       </div>
+
+      
     </main>
   );
 }
