@@ -1,15 +1,24 @@
-
 /* MOBILE ANPASSUNG */
-
 @media (max-width: 768px) {
   body {
     background-color: #000;
+    overflow-x: hidden;
     -webkit-user-select: none;
     user-select: none;
   }
 
-  .logo {
+  .logo,
+  .top-btn {
     display: none;
+  }
+
+  .Sidebar-container {
+    width: 76%;
+    max-height: 75dvh;
+    margin: 12% auto 0;
+    overflow-y: auto;
+    box-sizing: border-box;
+    background: linear-gradient(190deg, rgba(3, 3, 3, 1) 61%, rgba(163, 163, 163, 1) 100%);
   }
 
   .Sidebar-container .searchbar-container {
@@ -28,29 +37,15 @@
   .Sidebar-container .searchbar-input {
     flex: 1;
     min-width: 0;
-    width: 100%;
-    padding: 14px;
+    width: auto;
+    padding: 12px 14px;
     box-sizing: border-box;
   }
 
   .Sidebar-container .searchbar-button {
     position: static;
-    top: auto;
-    left: auto;
-    right: auto;
     white-space: nowrap;
   }
-
-  .Sidebar-container {
-    width: 75%;
-    height: 70%;
-    top: 12%;
-    margin-left: 12%;
-    background: #030303;
-    background: linear-gradient(190deg, rgba(3, 3, 3, 1) 61%, rgba(163, 163, 163, 1) 100%);
-  }
-
-  
 
   .Sidebar-container li a {
     display: flex;
@@ -58,11 +53,9 @@
   }
 
   .gallery-slider {
-    max-width: 90%;
-  }
-
-  .top-btn {
-    display: none;
+    width: 100%;
+    max-width: 92%;
+    margin: 0 auto;
   }
 
   .popup-header img {
@@ -70,26 +63,29 @@
   }
 
   .popup-content h1 {
-    font-size: 80%;
+    font-size: 1.25rem;
   }
 
   .popup-content p {
-    font-size: 50%;
+    font-size: 0.9rem;
   }
 
   .popup-buttons {
     width: 94%;
     flex-direction: column;
+    gap: 8px;
   }
 
   .legal-notice-popup {
     top: 50%;
     left: 50%;
+    transform: translate(-50%, -50%);
     width: calc(100vw - 24px);
-    max-height: calc(100vh - 24px);
     max-height: calc(100dvh - 24px);
     padding: 16px;
+    overflow-y: auto;
     -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
   }
 
   .legal-notice-logo {
@@ -103,10 +99,17 @@
     margin: 12px 0 6px;
     font-size: 22px;
   }
-
 }
 
-@media (orientation: landscape) and (max-width: 1024px) and (max-height: 600px) {
+@media (max-width: 768px) and (orientation: landscape) {
+  .Sidebar-container {
+    width: 85%;
+    height: auto;
+    max-height: calc(100dvh - 72px);
+    margin: 56px auto 0;
+    overflow-y: auto;
+  }
+
   .Sidebar-container .searchbar-container {
     gap: 6px;
     padding: 8px;
@@ -122,14 +125,182 @@
   }
 }
 
-@media (max-width: 768px) and (orientation: landscape) {
-  .Sidebar-container {
-    width: 85%;
-    height: auto;
-    max-height: calc(100vh - 72px);
-    top: 56px;
-    margin-left: 7.5%;
+
+/* 1. NORMALER MOBILE-BEREICH (Hochkant & allgemein <= 768px) */
+@media (max-width: 768px) {
+  html,
+  body {
+    background-color: #000;
+    overflow-x: hidden;
+    max-width: 100%;
     box-sizing: border-box;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  .logo,
+  .top-btn {
+    display: none;
+  }
+
+  .gallery-slider {
+    position: relative;
+    width: 100%;
+    max-width: 92%;
+    height: 32dvh;
+    min-height: 190px;
+    margin: 0 auto;
+  }
+
+  .category-container {
+    position: static;
+    transform: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 12px 14px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    box-sizing: border-box;
+  }
+
+  .category-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  .style-btn {
+    flex-shrink: 0;
+    padding: 8px 14px;
+    font-size: 12px;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+
+  .top10-section {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 0 32px;
+    box-sizing: border-box;
+  }
+
+  .top10-text {
+    font-size: clamp(1.25rem, 5vw, 1.6rem);
+    text-align: center;
+    margin: 0 12px 12px;
+  }
+
+  .top10-section .movie-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 16px;
+    padding: 0 12px 16px;
+    scroll-snap-type: x proximity;
+    scroll-padding-left: 12px;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .top10-section .movie-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .top10-section .movie-grid > * {
+    flex: 0 0 85%;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+
+  .top10-number {
+    font-size: clamp(4rem, 20vw, 7rem);
+    line-height: 1;
+    margin-left: 3%;
+  }
+
+  .Sidebar-container {
+    width: 76%;
+    max-height: 75dvh;
+    margin: 12% auto 0;
     overflow-y: auto;
+    box-sizing: border-box;
+    background: linear-gradient(190deg, rgba(3, 3, 3, 1) 61%, rgba(163, 163, 163, 1) 100%);
+  }
+
+  .Sidebar-container .searchbar-container {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .Sidebar-container .searchbar-input {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    padding: 12px 14px;
+    box-sizing: border-box;
+  }
+
+  .Sidebar-container .searchbar-button {
+    position: static;
+    white-space: nowrap;
+  }
+
+  .Sidebar-container li a {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .popup-header img {
+    max-width: 80%;
+  }
+
+  .popup-content h1 {
+    font-size: 1.25rem;
+  }
+
+  .popup-content p {
+    font-size: 0.9rem;
+  }
+
+  .popup-buttons {
+    width: 94%;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .legal-notice-popup {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    padding: 16px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+  }
+
+  .legal-notice-logo {
+    min-height: 44px;
+    padding: 6px;
+    gap: 8px;
+    font-size: 18px;
+  }
+
+  .legal-heading {
+    margin: 12px 0 6px;
+    font-size: 22px;
   }
 }
+
