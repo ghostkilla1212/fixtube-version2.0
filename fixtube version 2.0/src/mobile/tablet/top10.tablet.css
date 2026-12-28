@@ -1,14 +1,26 @@
-@media (min-width: 769px) and (max-width: 1200px) {
+@media (min-width: 769px) and (max-width: 1024px) {
   .top10-section {
-    width: 94%;
+    width: 100%;
     margin: 0 auto;
-    padding-top: 29px;
   }
-}
 
-@media (orientation: landscape) and (min-width: 769px) and (max-width: 1366px) {
-  .top10-section {
-    max-width: 200%;
-   padding-top: 9%;
+  .top10-section .movie-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 0 16px 20px;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  .top10-section .movie-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* ~2 Karten nebeneinander + Peek auf die 3. */
+  .top10-section .movie-grid > * {
+    flex: 0 0 46%;
+    scroll-snap-align: start;
   }
 }
