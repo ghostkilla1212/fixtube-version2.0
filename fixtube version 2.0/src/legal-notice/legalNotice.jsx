@@ -1,6 +1,6 @@
 import { useState } from 'react';
+import { createPortal } from 'react-dom';
 import './legalNotice.css';
-import legalNoticeIcon from '/src/assets/logo/icon ordner/gavel.png';
 
 export default function LegalNoticeMenu() {
   const [isOpen, setIsOpen] = useState(false);
@@ -9,15 +9,17 @@ export default function LegalNoticeMenu() {
 
   return (
     <div className="legal-notice-menu">
-      <button className="legal-notice-btn" onClick={() => setIsOpen(!isOpen)}>
-        <img src={legalNoticeIcon} alt="Legal Notice" />
-        <span>Legal Notice</span>
+      <button
+        className="legal-notice-btn Sidebar-container-btn"
+        onClick={() => setIsOpen(!isOpen)}
+        aria-expanded={isOpen}
+      >
+        Legal Notice
       </button>
 
-      {isOpen && (
-        <div className="legal-notice-popup">
+      {isOpen && createPortal(
+        <div className="legal-notice-popup" role="dialog" aria-modal="true" aria-label="Fixtube Legal Notice">
           <div className="legal-notice-logo">
-            <img src={legalNoticeIcon} alt="" />
             <span>Fixtube Legal Notice</span>
           </div>
           <p className='legal-text'>
@@ -32,7 +34,8 @@ export default function LegalNoticeMenu() {
      Note on the Project, Hosting, and Copyright
 This website is purely a hobbyist and fan project dedicated to preserving and making historic film classics accessible. The platform is operated without any commercial interests—we do not display any advertisements and do not generate any revenue from the content provided.
           </p>
-        </div>
+        </div>,
+        document.body
       )}
     </div>
   );

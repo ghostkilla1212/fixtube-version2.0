@@ -1,9 +1,7 @@
 import React from 'react';
-import Login from '../login/login.jsx';
-import LegalNoticeMenu from '../legal-notice/legalNotice.jsx'
-import homeIcon from '../assets/logo/icon ordner/home.png';
-import crownIcon from '../assets/logo/icon ordner/crown.png';
-import './text-icon.css';
+import SearchBar from '../searchbar/SearchBar.jsx';
+import '../searchbar/Searchbar.css';
+import ArchiveSearchResults from '../searchbar/ArchiveSearchResults.jsx';
 
 
 function Sidebar(props) {
@@ -14,19 +12,8 @@ function Sidebar(props) {
    <div className='Sidebar-container'>
     <ul>
       <li>
-        <button className='text-icon-btn'>
-          <img src={homeIcon} alt='home'></img>
-           <a href='https://github.com/ghostkilla1212/fixtube-version2.0'>Home</a>
-        </button>
-       
-       <button className='text-icon-btn'>
-         <img src={crownIcon} alt='Fixtube premium'></img>
-         <a href='https://github.com/ghostkilla1212/fixtube-version2.0'>fixtube premium</a>
-       </button>
-
-
-         <Login />
-         <LegalNoticeMenu />
+        <SearchBar />
+        <ArchiveSearchResults />
       </li>
     </ul>
    </div>

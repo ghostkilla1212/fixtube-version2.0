@@ -12,44 +12,33 @@
     display: none;
   }
 
-  .login-container .login-container {
-    margin-left: 0;
-  }
-
-  .login-container input {
-    width: 90%;
-    padding: 12px;
-    margin-bottom: 12px;
-    box-sizing: border-box;
-  }
-
-  .login-container button {
-    padding: 12px;
-    width: 90%;
-  }
-
-  .login-container p {
-    font-size: 85%;
-  }
-
-  .profile-container img {
-    width: 65px;
-  }
-
-  .searchbar-container {
+  .Sidebar-container .searchbar-container {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
     padding: 10px;
-    width: 80%;
     box-sizing: border-box;
   }
 
-  .searchbar-input {
+  .Sidebar-container .searchbar-input {
+    flex: 1;
+    min-width: 0;
     width: 100%;
     padding: 14px;
     box-sizing: border-box;
   }
 
-  .searchbar-button {
-    right: 0;
+  .Sidebar-container .searchbar-button {
+    position: static;
+    top: auto;
+    left: auto;
+    right: auto;
+    white-space: nowrap;
   }
 
   .Sidebar-container {
@@ -61,11 +50,7 @@
     background: linear-gradient(190deg, rgba(3, 3, 3, 1) 61%, rgba(163, 163, 163, 1) 100%);
   }
 
-  .Sidebar-container-btn img {
-    width: 90px;
-    top: 53px;
-    left: 66%;
-  }
+  
 
   .Sidebar-container li a {
     display: flex;
@@ -97,61 +82,54 @@
     flex-direction: column;
   }
 
-  .legal-notice-popup textarea {
-    width: 90%;
-    padding: 10px;
-    box-sizing: border-box;
-  }
-
-  .legal-notice-menu {
-    position: relative;
-    bottom: auto;
-    margin-top: 12px;
-  }
-
-  .legal-notice-btn {
-    min-height: 44px;
-    font-size: 100%;
-  }
-
-  .legal-notice-btn img {
-    width: 28px;
-  }
-
   .legal-notice-popup {
-    position: fixed;
-    top: 8%;
-    right: 5%;
-    left: 5%;
-    width: auto;
-    height: auto;
-    max-height: 84%;
-    overflow-y: auto;
-    box-sizing: border-box;
-    padding: 12px;
+    top: 50%;
+    left: 50%;
+    width: calc(100vw - 24px);
+    max-height: calc(100vh - 24px);
+    max-height: calc(100dvh - 24px);
+    padding: 16px;
+    -webkit-overflow-scrolling: touch;
   }
 
   .legal-notice-logo {
-    position: relative;
-    bottom: auto;
     min-height: 44px;
     padding: 6px;
     gap: 8px;
-  }
-
-  .legal-notice-logo img {
-    width: 32px;
-    margin-left: 0;
+    font-size: 18px;
   }
 
   .legal-heading {
     margin: 12px 0 6px;
-    font-size: 150%;
+    font-size: 22px;
   }
 
-  .legal-text {
+}
+
+@media (orientation: landscape) and (max-width: 1024px) and (max-height: 600px) {
+  .Sidebar-container .searchbar-container {
+    gap: 6px;
     padding: 8px;
-    font-size: 90%;
-    line-height: 1.45;
+  }
+
+  .Sidebar-container .searchbar-input {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .Sidebar-container .searchbar-button {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) and (orientation: landscape) {
+  .Sidebar-container {
+    width: 85%;
+    height: auto;
+    max-height: calc(100vh - 72px);
+    top: 56px;
+    margin-left: 7.5%;
+    box-sizing: border-box;
+    overflow-y: auto;
   }
 }
