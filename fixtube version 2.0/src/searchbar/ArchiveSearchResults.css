@@ -1,0 +1,62 @@
+.archive-search-results {
+  position: absolute;
+  z-index: 2;
+  top: 68px;
+  left: 5%;
+  width: 90%;
+  max-height: calc(100vh - 180px);
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 12px;
+  background: #080808;
+  color: white;
+  text-align: left;
+}
+
+.archive-search-note,
+.archive-search-message {
+  margin: 0 0 10px;
+  font-size: 13px;
+}
+
+.archive-search-card {
+  overflow: hidden;
+  margin-bottom: 12px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background: #111;
+}
+
+.archive-search-card:last-child {
+  margin-bottom: 0;
+}
+
+.archive-search-card .custom-video-screen {
+  height: 160px;
+}
+
+.archive-search-card .custom-video-controls {
+  flex-wrap: wrap;
+}
+
+.archive-search-info {
+  padding: 10px;
+}
+
+.archive-search-info h3,
+.archive-search-info p {
+  margin: 0 0 6px;
+}
+
+.archive-search-info a {
+  color: #c7dcff;
+}
+
+@media (max-width: 768px) {
+  .archive-search-results {
+    top: 64px;
+    max-height: calc(100vh - 150px);
+  }
+}

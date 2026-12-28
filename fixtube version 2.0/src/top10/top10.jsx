@@ -17,7 +17,7 @@ export default function Top10({ movies = [] }) {
 
     const timer = setInterval(() => {
       setStartIndex((prev) => (prev + 1) % movies.length);
-    }, 10800000);
+    }, 30000);
 
     return () => clearInterval(timer);
   }, [movies.length]);
