@@ -16,8 +16,9 @@
 }
 
 .movie-card {
+  flex-direction: column;
   overflow: hidden;
-  border: 2px solid gray;
+  border: 1px solid gray;
   border-radius: 12px;
   background: none;
 }
