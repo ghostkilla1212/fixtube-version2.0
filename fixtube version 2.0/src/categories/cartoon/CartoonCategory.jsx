@@ -130,7 +130,8 @@ const featuredMovies = [
   },
 ];
 
-const pageSize = 12;
+// Fetch a larger batch so more classic shorts and feature cartoons appear at once.
+const pageSize = 48;
 
 function parseRuntime(value) {
   if (typeof value !== 'string') {
@@ -228,7 +229,7 @@ export default function CartoonCategory() {
     const url = new URL('https://archive.org/advancedsearch.php');
     url.searchParams.set(
       'q',
-      'collection:classic_cartoons AND mediatype:movies AND (color:color OR color:Cinecolor)',
+      'collection:classic_cartoons AND mediatype:movies',
     );
     url.searchParams.set('rows', String(pageSize));
     url.searchParams.set('page', String(page));
@@ -271,9 +272,7 @@ export default function CartoonCategory() {
             return false;
           }
 
-          return typeof movie.color === 'string'
-            && /color/i.test(movie.color)
-            && formatLicenseLabel(movie.licenseurl) !== null
+          return formatLicenseLabel(movie.licenseurl) !== null
             && runtimeSeconds !== null
             && !/trailer|compilation|collection/i.test(movie.title);
         })
@@ -288,7 +287,9 @@ export default function CartoonCategory() {
             runtimeSeconds: parseRuntime(movie.runtime),
             category: 'Cartoon',
             archiveId: movie.identifier,
-            animationType: 'Color animation',
+            animationType: typeof movie.color === 'string' && /color/i.test(movie.color)
+              ? 'Color animation'
+              : 'Classic animation',
             creator,
             licenseLabel: formatLicenseLabel(movie.licenseurl),
             licenseUrl: movie.licenseurl,
