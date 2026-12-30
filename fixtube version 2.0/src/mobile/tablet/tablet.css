@@ -5,8 +5,7 @@
   }
 
   .logo {
-    width: 160px;
-    top: 5px;
+    display: none;
   }
 
   .searchbar-container {
@@ -154,6 +153,10 @@
 
 @media (orientation: landscape) and (min-width: 769px) and (max-width: 1366px) {
 .gallery-slider {
+  display: none;
+}
+
+.logo {
   display: none;
 }
 }
