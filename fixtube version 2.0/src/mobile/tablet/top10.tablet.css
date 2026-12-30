@@ -1,7 +1,7 @@
 @media (min-width: 769px) and (max-width: 1024px) {
   .top10-section {
     width: 100%;
-    margin: 0 auto;
+    padding-top: 0;
   }
 
   .top10-section .movie-grid {
@@ -24,3 +24,10 @@
     scroll-snap-align: start;
   }
 }
+
+@media (orientation: landscape) and (min-width: 769px) and (max-width: 1366px) {
+  .top10-section {
+    padding-top: 200px;
+  }
+}
+
