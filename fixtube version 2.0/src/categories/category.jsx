@@ -8,6 +8,7 @@ import '../mobile/tablet/category.tablet.css';
 import '../mobile/tablet/video-cards.tablet.css';
 import CartoonCategory, { CartoonCategoryButton } from './cartoon/CartoonCategory.jsx';
 import Top10 from '../top10/top10.jsx';
+import Card from '../main card/card.jsx';
 
 const categories = [
   { name: 'Horror', subject: 'horror' },
@@ -348,9 +349,10 @@ export default function Categories() {
           />
         </div>
         {activeCategory === null && (
-          <Top10
-            movies={featuredMovies}
-          />
+          <>
+            <Top10 movies={featuredMovies} />
+            <Card />
+          </>
         )}
         {activeCategory === 'Cartoon' ? (
           <CartoonCategory />
