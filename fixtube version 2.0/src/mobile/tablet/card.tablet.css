@@ -1,0 +1,17 @@
+@media (min-width: 769px) and (max-width: 1024px) {
+  .home-card {
+    width: 100%;
+    margin-top: -3%;
+  }
+
+
+  .home-card .movie-grid > * {
+    flex: 0 0 46%;
+  }
+}
+
+@media (orientation: landscape) and (min-width: 769px) and (max-width: 1280px) {
+  .home-card {
+    margin-top: -135px;
+  }
+}

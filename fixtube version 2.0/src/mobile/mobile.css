@@ -12,6 +12,8 @@
   display: none;
   }
 
+  
+
   .Sidebar-container {
     width: 76%;
     max-height: 75dvh;
@@ -116,6 +118,8 @@
   .Sidebar-container .searchbar-button {
     font-size: 14px;
   }
+
+  
 }
 
 

@@ -1,0 +1,18 @@
+.home-card {
+  max-width: 1200px;
+  margin-top: -50%;
+  color: white;
+}
+
+.home-card .home-movie-card {
+  position: relative;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid gray;
+  border-radius: 12px;
+  background: #080808;
+}
+
+.home-card .movie-info {
+  padding: 14px;
+}
