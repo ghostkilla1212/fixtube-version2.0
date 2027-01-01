@@ -1,3 +1,8 @@
-name = "fixtube-version-2"
-compatibility_date = "2027-01-01"
-pages_build_output_dir = "fixtube version 2.0/dist"
+{
+  "name": "fixtubemovies",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
